@@ -1,7 +1,9 @@
+# Project Intake
+
 > **Project:** Website khám phá lịch sử và văn hóa Việt Nam  
 > **Course:** IE104 – Internet và Công nghệ Web  
 > **Status:** In Review  
-> **Version:** v0.1  
+> **Version:** v0.2  
 > **Owner:** Trần Đức Mạnh  
 > **Reviewers:** Võ Hữu Bảo Long, Phạm Đại Quốc Nguyên  
 > **Created:** 02/10/2026  
@@ -26,11 +28,7 @@ Tài liệu này nhằm đảm bảo toàn bộ team có cùng cách hiểu về
 
 Project Intake không phải Product Definition hoặc Requirements Specification hoàn chỉnh.
 
-> Requirements Specification: tài liệu đặc tả
-
 Các nội dung liên quan đến user, problem, feature và scope tại thời điểm này được xem là **initial hypothesis** và có thể thay đổi sau Discovery.
-
-> initial hypothesis: giả thuyết ban đầu
 
 ---
 
@@ -50,7 +48,7 @@ Việc này được hiểu là:
 
 > Hướng đề tài ban đầu đã được chấp nhận để nhóm tiếp tục nghiên cứu và phát triển.
 
-Tuy nhiên, điều này không đồng nghĩa toàn bộ feature, scope hoặc requirement hiện tại đã được xác nhận cố định.
+Điều này không đồng nghĩa toàn bộ feature, scope hoặc requirement hiện tại đã được xác nhận cố định.
 
 ---
 
@@ -92,16 +90,15 @@ Các nhận định trên hiện là đánh giá ban đầu của team và sẽ 
 
 ---
 
-## 5. Intake Inputs
+## 5. Sources & References
 
-| ID | Input | Source | Type | Status |
-|---|---|---|---|---|
-| IN-01 | IE104 Project Guide | Giảng viên | Official Requirement | Received |
-| IN-02 | Yêu cầu kỹ thuật của môn học | Giảng viên | Constraint | Received |
-| IN-03 | Rubric đánh giá đồ án | Giảng viên | Evaluation Criteria | Received |
-| IN-04 | Initial Project Proposal | Team | Proposal | Available |
-| IN-05 | Phản hồi về hướng đề tài | Giảng viên | Stakeholder Feedback | Received |
-| IN-06 | Initial Feature Ideas | Team | Product Hypothesis | Draft |
+| Source | Purpose |
+|---|---|
+| IE104 Project Guide | Yêu cầu môn học, technical constraints, deliverables và tiêu chí đánh giá |
+| Initial Project Proposal | Định hướng đề tài và các feature idea ban đầu của team |
+| Lecturer Feedback | Xác nhận team có thể tiếp tục triển khai hướng đề tài |
+
+Các file nguồn và tài liệu tham khảo được lưu tại **Project Hub Repository**.
 
 ---
 
@@ -163,7 +160,7 @@ Nhóm không đặt mục tiêu chỉ hoàn thành đủ yêu cầu tối thiể
 
 Project hướng đến mức:
 
-**Portfolio-grade / Near production-quality demo**
+**Portfolio-grade / Polished demo**
 
 Mục tiêu chất lượng bao gồm:
 
@@ -432,7 +429,7 @@ Các thành viên cùng tham gia vào:
 - testing;
 - decision making.
 
-Mỗi thành viên có các focus area dựa trên thế mạnh, nhưng không bị giới hạn chỉ làm công việc thuộc focus area đó.
+Mỗi thành viên có các focus area dựa trên thế mạnh và định hướng phụ trách chính, nhưng không bị giới hạn chỉ làm công việc thuộc các focus area đó.
 
 | Thành viên | Focus Area / Strengths |
 |---|---|
@@ -499,168 +496,67 @@ Các nhóm risk cần được đánh giá trong Discovery:
 
 > **Status:** TBD during Discovery
 
-Risk được xác nhận sau này sẽ được quản lý tại [[Risk Register]].
+Các risk đã được xác nhận và cần theo dõi sẽ được quản lý tại [[Risk Register]].
 
 ---
 
-## 21. Discovery Research Plan
+## 21. Discovery Handoff
 
-Research được chia thành ba workstream chính nhằm đảm bảo cả ba thành viên đều tham gia vào quá trình hiểu product trước khi development bắt đầu.
+Project Intake chỉ xác định những research area cần được xử lý tiếp theo.
 
-### Workstream A — User & Problem Research
+Chi tiết về:
 
-**Owner:** Trần Đức Mạnh
+- research questions;
+- workstream ownership;
+- research method;
+- expected output;
+- cross review;
+- synthesis process;
 
-Research focus:
+được quản lý tại **[[Discovery Overview]]**.
 
-- xác định Primary User;
-- hành vi hiện tại của user;
-- cách user tiếp cận lịch sử và văn hóa;
-- pain point;
-- user need;
-- problem validation.
+Các research track dự kiến gồm:
 
-Expected Output:
+- User & Problem Research;
+- Competitive & UX Research;
+- Data & Technical Research.
 
-**User & Problem Research Findings**
-
-### Workstream B — Data & Technical Research
-
-**Owner:** Võ Hữu Bảo Long
-
-Research focus:
-
-- nguồn dữ liệu;
-- độ tin cậy của dữ liệu;
-- data structure;
-- entity relationship;
-- JSON/data model;
-- client-side architecture;
-- timeline feasibility;
-- map feasibility;
-- API / Fetch;
-- technical limitation.
-
-Expected Output:
-
-**Data & Technical Research Findings**
-
-### Workstream C — Competitive & UX Research
-
-**Owner:** Phạm Đại Quốc Nguyên
-
-Research focus:
-
-- các website/app tương tự;
-- information architecture;
-- navigation;
-- timeline pattern;
-- map interaction;
-- linked-content experience;
-- responsive behavior;
-- điểm mạnh;
-- hạn chế;
-- UX opportunities.
-
-Expected Output:
-
-**Competitive & UX Research Findings**
+Kết quả cuối cùng của Discovery sẽ được tổng hợp tại **[[Discovery Synthesis]]**.
 
 ---
 
-## 22. Cross Review
+## 22. Decision Management
 
-Sau khi hoàn thành individual research, mỗi thành viên phải trình bày kết quả cho hai thành viên còn lại.
+Các quyết định khởi tạo đã được thống nhất trong quá trình setup project sẽ được ghi nhận và duy trì tại **[[Decision Log]]**.
 
-Review tập trung vào:
+Project Intake không đóng vai trò là nguồn lưu trữ lâu dài cho toàn bộ decision của project.
 
-```text
-Research Question
-        ↓
-Evidence
-        ↓
-Finding
-        ↓
-Insight
-        ↓
-Impact on Product
-        ↓
-Recommendation
-```
+Những decision ảnh hưởng đến:
 
-Mục tiêu là đảm bảo knowledge không bị giới hạn trong từng workstream riêng biệt.
+- product direction;
+- scope;
+- technical approach;
+- project process;
+- tooling;
+
+cần được cập nhật vào Decision Log khi được team thống nhất.
 
 ---
 
-## 23. Discovery Synthesis
-
-Sau Cross Review, cả ba thành viên cùng thực hiện Discovery Synthesis.
-
-Input:
-
-```text
-User & Problem Research
-          +
-Competitive & UX Research
-          +
-Data & Technical Research
-          ↓
-    Discovery Synthesis
-```
-
-Discovery Synthesis cần trả lời:
-
-- Primary User là ai?
-- Problem nào đã có evidence?
-- Assumption nào được validate?
-- Assumption nào bị invalidated?
-- Opportunity nào đáng theo đuổi?
-- Feature nào thực sự hỗ trợ problem?
-- Data có khả thi không?
-- Technical approach có khả thi không?
-- Scope nào phù hợp với team?
-
-Output:
-
-**[[Discovery Synthesis]]**
-
----
-
-## 24. Initial Decision Log
-
-| ID | Decision | Status |
-|---|---|---|
-| DEC-001 | Chọn đề tài Website khám phá lịch sử và văn hóa Việt Nam | Confirmed |
-| DEC-002 | Sử dụng Jira để quản lý công việc | Confirmed |
-| DEC-003 | Sử dụng GitHub để quản lý source code | Confirmed |
-| DEC-004 | Sử dụng GitHub Wiki làm project documentation | Confirmed |
-| DEC-005 | Sử dụng Figma cho UI/UX | Confirmed |
-| DEC-006 | Sử dụng Discord cho communication | Confirmed |
-| DEC-007 | Sử dụng Google Drive cho report, slide và submission files | Confirmed |
-| DEC-008 | Research được chia thành ba workstream | Confirmed |
-| DEC-009 | Team hoạt động theo hướng cross-functional | Confirmed |
-| DEC-010 | Quality target hướng tới portfolio-grade demo | Confirmed |
-
-Các quyết định mới hoặc thay đổi quan trọng sẽ được quản lý tại [[Decision Log]].
-
----
-
-## 25. Immediate Action Items
+## 23. Immediate Action Items
 
 | ID | Action | Owner | Output |
 |---|---|---|---|
-| ACT-01 | Hoàn thiện Project Intake | Team | Approved Project Intake |
-| ACT-02 | Thiết lập Discovery documentation | Team | Discovery workspace |
-| ACT-03 | User & Problem Research | Trần Đức Mạnh | Research Findings |
-| ACT-04 | Data & Technical Research | Võ Hữu Bảo Long | Research Findings |
-| ACT-05 | Competitive & UX Research | Phạm Đại Quốc Nguyên | Research Findings |
-| ACT-06 | Cross Review | All | Reviewed Findings |
-| ACT-07 | Discovery Synthesis | All | Discovery Synthesis |
-| ACT-08 | Product Definition Workshop | All | Product Definition v0.1 |
+| ACT-01 | Hoàn thiện và review Project Intake | Team | Approved Project Intake |
+| ACT-02 | Thiết lập Discovery documentation | Team | [[Discovery Overview]] |
+| ACT-03 | Chuẩn bị và phân chia Discovery workstreams | Team | Research plan |
+| ACT-04 | Bắt đầu Discovery Research | All | Research findings |
+| ACT-05 | Thực hiện Discovery Synthesis | All | [[Discovery Synthesis]] |
+| ACT-06 | Tổ chức Product Definition Workshop | All | Product Definition v0.1 |
 
 ---
 
-## 26. Open Project Information
+## 24. Open Project Information
 
 | ID | Information | Status |
 |---|---|---|
@@ -675,11 +571,40 @@ Các quyết định mới hoặc thay đổi quan trọng sẽ được quản 
 
 ---
 
-## 27. Approval
+## 25. Intake Exit Criteria
+
+Project Intake được xem là hoàn thành khi:
+
+- [ ] Project context đã được team thống nhất.
+- [ ] Course requirements và constraints đã được ghi nhận.
+- [ ] Initial Project Objective đã rõ.
+- [ ] Initial Problem Hypothesis đã được ghi nhận.
+- [ ] Initial Product Hypothesis đã được ghi nhận.
+- [ ] Initial Scope Hypothesis đã được ghi nhận.
+- [ ] Assumptions đã được phân biệt với facts.
+- [ ] Open Questions đã được ghi nhận.
+- [ ] Team Model và Project Tooling đã được thống nhất.
+- [ ] Discovery handoff đã rõ.
+- [ ] Immediate Action Items đã có owner.
+- [ ] Tất cả thành viên đã review Project Intake.
+
+Khi các điều kiện cần thiết được đáp ứng:
+
+```text
+Project Intake
+     ↓
+  Approved
+     ↓
+  Discovery
+```
+
+---
+
+## 26. Approval
 
 | Member | Review Status |
 |---|---|
-| Trần Đức Mạnh | Accept |
+| Trần Đức Mạnh | Pending |
 | Võ Hữu Bảo Long | Pending |
 | Phạm Đại Quốc Nguyên | Pending |
 
