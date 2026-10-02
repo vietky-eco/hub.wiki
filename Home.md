@@ -82,7 +82,7 @@ Mỗi người có một số mảng ưu tiên dựa trên thế mạnh, nhưng 
 |---|---|
 | Trần Đức Mạnh | Project Coordination / Product & BA / DevOps |
 | Võ Hữu Bảo Long | Application Logic / Data Dev / Technical Implementation |
-| Phạm Đại Quốc Nguyên | Frontend Dev / UI/UX Designer / QA & Technical Review |
+| Phạm Đại Quốc Nguyên | Frontend Dev / UIUX Designer / QA & Technical Review |
 ---
 
 ## Project Resources
