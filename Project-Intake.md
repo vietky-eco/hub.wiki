@@ -3,7 +3,7 @@
 > **Project:** Website khám phá lịch sử và văn hóa Việt Nam  
 > **Course:** IE104 – Internet và Công nghệ Web  
 > **Status:** In Review  
-> **Version:** v0.3  
+> **Version:** v0.4  
 > **Owner:** Trần Đức Mạnh  
 > **Reviewers:** Võ Hữu Bảo Long, Phạm Đại Quốc Nguyên  
 > **Created:** 02/10/2026  
@@ -19,8 +19,9 @@ Tài liệu này nhằm đảm bảo toàn bộ team có cùng cách hiểu về
 
 - bối cảnh và mục tiêu ban đầu;
 - các requirement và constraint đã biết;
+- các decision đã được team chốt;
 - target audience, problem và product hypothesis;
-- phạm vi tạm thời dùng để kiểm soát scope;
+- planning baseline dùng để kiểm soát scope;
 - các assumption và open question cần được kiểm chứng;
 - các dependency và risk ban đầu;
 - cách tổ chức team và project tooling;
@@ -28,7 +29,11 @@ Tài liệu này nhằm đảm bảo toàn bộ team có cùng cách hiểu về
 
 Project Intake **không phải** Product Definition hoặc Requirements Specification hoàn chỉnh.
 
-Các nội dung liên quan đến user, problem, feature và scope tại thời điểm này được xem là **initial hypothesis** hoặc **provisional decision** và có thể thay đổi sau Discovery.
+Nội dung trong tài liệu được phân biệt thành:
+
+- **Confirmed Decision:** team đã thống nhất và đang dùng làm baseline;
+- **Provisional Decision:** quyết định tạm thời, có thể thay đổi khi có evidence mới;
+- **Hypothesis / Assumption:** chưa được kiểm chứng và cần được validate trong Discovery.
 
 ---
 
@@ -40,13 +45,21 @@ Nhóm tự đề xuất đề tài:
 
 **Website khám phá lịch sử và văn hóa Việt Nam**
 
-Trước khi chính thức triển khai, nhóm đã gửi định hướng ban đầu cho giảng viên phụ trách để xin ý kiến.
-
-Giảng viên đã phản hồi rằng nhóm có thể tiếp tục triển khai hướng đề tài này.
+Nhóm đã gửi định hướng ban đầu cho giảng viên phụ trách và nhận được phản hồi cho phép tiếp tục triển khai hướng đề tài.
 
 > Hướng đề tài ban đầu đã được chấp nhận để nhóm tiếp tục nghiên cứu và phát triển.
 
-Việc chấp nhận hướng đề tài **không đồng nghĩa** toàn bộ feature, scope hoặc requirement hiện tại đã được xác nhận cố định.
+Việc chấp nhận hướng đề tài **không đồng nghĩa** toàn bộ feature, scope hoặc requirement đã được giảng viên xác nhận cố định.
+
+Trong buổi họp nhóm lần 1 ngày **23/09/2026**, team đã thống nhất một số baseline quan trọng về:
+
+- hướng sản phẩm data-driven;
+- các nhóm entity chính;
+- phạm vi nội dung lịch sử ban đầu;
+- các capability trọng tâm;
+- cấu trúc dữ liệu JSON;
+- các feature chưa ưu tiên;
+- hướng nghiên cứu kỹ thuật ban đầu.
 
 ---
 
@@ -54,37 +67,39 @@ Việc chấp nhận hướng đề tài **không đồng nghĩa** toàn bộ fe
 
 Nhóm dự kiến xây dựng một website giúp người dùng khám phá lịch sử và văn hóa Việt Nam thông qua **mối liên hệ giữa các nội dung**, thay vì chỉ tiếp cận từng bài viết riêng biệt.
 
-Các nhóm nội dung chính có thể bao gồm:
+Website được định hướng theo mô hình **data-driven**, trong đó nội dung được tổ chức thành các entity có quan hệ với nhau.
 
-- thời kỳ;
-- sự kiện;
-- nhân vật;
-- địa danh;
-- văn hóa.
+### Core Entity Types
 
-Project hướng tới trải nghiệm cho phép người dùng tiếp tục khám phá từ một nội dung sang các nội dung có liên quan theo:
+- Thời kỳ;
+- Sự kiện;
+- Nhân vật;
+- Địa danh;
+- Văn hóa.
 
-- thời gian;
-- không gian;
-- nhân vật;
-- sự kiện;
-- chủ đề.
+Project hướng tới trải nghiệm cho phép người dùng:
+
+- xem tiến trình lịch sử theo thời gian;
+- mở nội dung chi tiết của một entity;
+- xem các entity liên quan;
+- tiếp tục khám phá từ entity hiện tại sang entity khác;
+- nhìn thấy mối quan hệ giữa các nội dung trong cùng bối cảnh lịch sử.
 
 ---
 
 ## 4. Project Motivation
 
-Nhóm lựa chọn đề tài với mong muốn thử sức với một hướng phát triển mới lạ hơn so với các website thông thường.
+Nhóm lựa chọn đề tài với mong muốn thử sức với một hướng phát triển mới lạ hơn so với website nội dung thông thường.
 
 Sau quá trình tham khảo ban đầu và cân nhắc một số hướng khác nhau, nhóm quyết định tiếp tục với đề tài lịch sử và văn hóa Việt Nam do nhận thấy hướng này:
 
 - có không gian để thử nghiệm cách tổ chức và liên kết thông tin;
-- có thể khai thác timeline và các mối quan hệ giữa dữ liệu;
-- có nhiều hướng phát triển về UI/UX;
+- có thể khai thác Timeline và relationship giữa các entity;
+- có nhiều hướng phát triển về UI/UX và information architecture;
 - phù hợp để xây dựng thành một portfolio project nghiêm túc;
-- có khả năng giới hạn scope để phù hợp với phạm vi môn học.
+- có khả năng giới hạn dataset và feature scope để phù hợp với phạm vi môn học.
 
-Các nhận định trên hiện là đánh giá ban đầu của team và sẽ tiếp tục được kiểm chứng trong Discovery.
+Các nhận định liên quan đến giá trị đối với user vẫn cần được kiểm chứng trong Discovery.
 
 ---
 
@@ -95,6 +110,7 @@ Các nhận định trên hiện là đánh giá ban đầu của team và sẽ 
 | IE104 Project Guide | Yêu cầu môn học, technical constraints, deliverables và tiêu chí đánh giá |
 | Initial Project Proposal | Định hướng đề tài và các feature idea ban đầu của team |
 | Lecturer Feedback | Xác nhận team có thể tiếp tục triển khai hướng đề tài |
+| Meeting Minutes #1 — 23/09/2026 | Ghi nhận các quyết định ban đầu về scope, data, feature và technical direction |
 
 Các file nguồn và tài liệu tham khảo được lưu tại **Project Hub Repository**.
 
@@ -176,12 +192,13 @@ Mục tiêu chất lượng bao gồm:
 
 Quality được ưu tiên hơn số lượng feature.
 
-Khi thời gian hoặc nguồn lực không đủ, team sẽ cắt giảm theo thứ tự:
+Khi thời gian hoặc nguồn lực không đủ, team sẽ:
 
-1. bỏ hoặc hoãn **Could Have**;
-2. giảm phạm vi của **Should Have**;
-3. giữ ổn định các capability thuộc provisional baseline;
-4. không thêm feature mới nếu chưa đánh giá impact lên timeline và core scope.
+1. hoãn các feature thuộc **Deferred / Non-core**;
+2. giảm phạm vi các supporting capability;
+3. giảm quy mô dataset nếu cần nhưng phải giữ đủ relationship để core experience còn có ý nghĩa;
+4. giữ ổn định các capability thuộc **Core Baseline**;
+5. không thêm feature mới nếu chưa đánh giá impact lên timeline và core scope.
 
 Quality target **không được phép làm scope vượt quá năng lực của team hoặc thời gian môn học**.
 
@@ -195,7 +212,7 @@ Target audience hiện tại chưa được xác nhận thông qua user research
 
 Các nhóm audience đang được cân nhắc:
 
-1. người muốn tiếp cận và khám phá văn hóa Việt Nam;
+1. người muốn tiếp cận và khám phá lịch sử, văn hóa Việt Nam;
 2. khách du lịch muốn tìm hiểu lịch sử, địa danh và văn hóa vùng miền;
 3. người yêu thích lịch sử;
 4. học sinh, sinh viên.
@@ -206,7 +223,7 @@ Các nhóm audience đang được cân nhắc:
 
 Do nguồn lực và thời gian có hạn, **học sinh/sinh viên và người trẻ quan tâm đến lịch sử – văn hóa** được ưu tiên làm nhóm tiếp cận ban đầu cho interview, survey hoặc usability feedback vì dễ tiếp cận và phù hợp để kiểm chứng sớm các assumption.
 
-Validation cohort **không đồng nghĩa** với việc đây chắc chắn là Primary User cuối cùng.
+Validation cohort **không đồng nghĩa** với Primary User cuối cùng.
 
 Một trong các mục tiêu chính của Discovery là xác định **Primary User** thực tế của sản phẩm.
 
@@ -242,20 +259,22 @@ Ví dụ, khi xem một sự kiện, người dùng có thể muốn biết:
 
 ## 11. Initial Product Hypothesis
 
-Nhóm đặt giả thuyết rằng việc tổ chức nội dung lịch sử và văn hóa theo dạng **liên kết giữa các entity và các hành trình khám phá** có thể giúp người dùng tiếp cận nội dung một cách tự nhiên hơn.
+Nhóm đặt giả thuyết rằng việc tổ chức nội dung lịch sử và văn hóa theo dạng **các entity có relationship**, kết hợp với Timeline và Knowledge Graph, có thể tạo ra trải nghiệm khám phá tự nhiên hơn.
 
-Concept ban đầu:
+Concept hiện tại:
 
 ```text
 Discover
    ↓
-Timeline / Search / Map / Route
+Timeline / Search
    ↓
 Entity
    ↓
-Related Entity
+Dynamic Detail
    ↓
-Related Content
+Related Content / Knowledge Graph
+   ↓
+Related Entity
    ↓
 Continue Exploring
 ```
@@ -264,64 +283,179 @@ Continue Exploring
 
 > **Cách tổ chức, kết nối và dẫn dắt người dùng khám phá dữ liệu lịch sử và văn hóa.**
 
----
-
-## 12. Provisional Planning Scope
-
-Phạm vi dưới đây được dùng làm **planning baseline tạm thời** để tránh project mở rộng không kiểm soát trước khi Discovery hoàn tất.
-
-Nó không phải Final Scope.
-
-### 12.1 Provisional Baseline
-
-Các capability được ưu tiên bảo vệ trong quá trình lập kế hoạch:
-
-#### Historical Timeline
-
-- thể hiện các giai đoạn và sự kiện theo trình tự thời gian;
-- cho phép người dùng chuyển từ timeline sang nội dung chi tiết có liên quan.
-
-#### Interconnected Content System
-
-- có các trang nội dung đại diện cho những entity chính;
-- thể hiện relation giữa thời kỳ, sự kiện, nhân vật, địa danh và văn hóa;
-- cho phép người dùng tiếp tục khám phá từ entity hiện tại sang entity liên quan.
-
-#### Exploration Route
-
-- triển khai ít nhất một dạng tuyến khám phá có phạm vi kiểm soát;
-- dùng để kiểm chứng giá trị của trải nghiệm khám phá theo mạch chủ đề.
-
-### 12.2 Candidate Scope
-
-#### Should Have
-
-- Search & Filter.
-
-#### Could Have
-
-- Interactive Map;
-- Era-based Visual Experience;
-- Interactive Quiz;
-- mở rộng thêm Exploration Route.
-
-### 12.3 Preliminary Out of Scope
-
-Các hạng mục dưới đây mặc định **không thuộc baseline hiện tại**, trừ khi Discovery cho thấy có lý do đủ mạnh để đưa vào:
-
-- hệ thống tài khoản và authentication;
-- social/community features;
-- comment hoặc user-generated content;
-- admin CMS riêng;
-- custom backend/server nếu không thực sự cần thiết;
-- real-time features;
-- bao phủ dữ liệu lịch sử và văn hóa ở quy mô toàn diện.
-
-> **Status:** Provisional — To Be Reviewed After Discovery
+> **Status:** To Be Validated
 
 ---
 
-## 13. Assumption Register
+## 12. Confirmed & Provisional Planning Scope
+
+Phần này phản ánh các decision đã được team chốt trong buổi họp lần 1 và các planning decision tạm thời đang được sử dụng để kiểm soát scope.
+
+### 12.1 Confirmed Content Scope
+
+Phạm vi nội dung ban đầu tập trung vào hai giai đoạn:
+
+#### Đại Cồ Việt — 968–1054
+
+Bao gồm:
+
+- Nhà Đinh;
+- Nhà Tiền Lê;
+- giai đoạn đầu Nhà Lý.
+
+#### Đại Việt — 1054–1400
+
+Bao gồm:
+
+- Nhà Lý;
+- Nhà Trần.
+
+> **Decision Status:** Confirmed Baseline
+
+Việc mở rộng ra ngoài hai giai đoạn này chỉ được xem xét sau khi core experience và dataset hiện tại hoạt động ổn định.
+
+---
+
+### 12.2 Core Baseline
+
+#### Event Timeline
+
+Hiển thị các sự kiện lịch sử theo thứ tự thời gian và cho phép chuyển sang nội dung chi tiết liên quan.
+
+#### Knowledge Graph
+
+Thể hiện relationship giữa:
+
+- thời kỳ;
+- sự kiện;
+- nhân vật;
+- địa danh;
+- văn hóa.
+
+#### Dynamic Detail Page
+
+Sử dụng template chung để hiển thị nhiều entity khác nhau dựa trên dữ liệu và ID thay vì tạo thủ công một HTML page riêng cho từng nội dung.
+
+#### Related Content
+
+Hiển thị các entity có relationship với nội dung người dùng đang xem và cho phép tiếp tục khám phá.
+
+#### Shared JSON Data Layer
+
+Các capability chính sử dụng chung dataset JSON thay vì hard-code dữ liệu trực tiếp vào từng page.
+
+> **Decision Status:** Confirmed Baseline
+
+---
+
+### 12.3 Supporting Capabilities
+
+#### Search
+
+Tìm kiếm theo entity hoặc nội dung.
+
+#### Filter
+
+Lọc theo loại dữ liệu, thời kỳ hoặc tiêu chí phù hợp.
+
+> **Decision Status:** Supporting / Planned
+
+---
+
+### 12.4 Deferred / Non-core
+
+Các feature sau chưa được ưu tiên triển khai trước khi core hoạt động ổn định:
+
+- Quiz;
+- Bookmark;
+- Recently Viewed;
+- Story Mode;
+- Timeline nhiều tầng;
+- animation phức tạp;
+- giao diện riêng hoàn toàn cho từng thời kỳ;
+- gamification.
+
+`Exploration Route` hiện **không thuộc Core Baseline** và cần được đánh giá lại sau Discovery nếu team muốn tiếp tục theo hướng này.
+
+---
+
+### 12.5 Explicitly Out of Current Scope
+
+- Historical Map;
+- Interactive SVG Map.
+
+> **Decision Status:** Explicitly Removed from Current Scope
+
+---
+
+## 13. Initial Dataset Baseline
+
+Team đã xác định một dataset baseline ban đầu để ước lượng effort và kiểm tra khả năng tạo đủ relationship giữa các entity.
+
+### 13.1 Đại Cồ Việt — 968–1054
+
+| Data Type | Initial Target |
+|---|---:|
+| Tổng quan thời kỳ | 1 |
+| Sự kiện | 6–8 |
+| Nhân vật | 4–6 |
+| Địa danh | 3–5 |
+| Nội dung văn hóa | 2–4 |
+| Relationship | 15–20 |
+
+### 13.2 Đại Việt — 1054–1400
+
+| Data Type | Initial Target |
+|---|---:|
+| Tổng quan thời kỳ | 1 |
+| Sự kiện | 10–14 |
+| Nhân vật | 8–10 |
+| Địa danh | 5–7 |
+| Nội dung văn hóa | 4–6 |
+| Relationship | 25–35 |
+
+Các con số trên là **planning baseline**, không phải final requirement.
+
+Discovery cần kiểm tra:
+
+- effort thực tế để thu thập và biên soạn;
+- chất lượng và độ tin cậy của source;
+- relation density có đủ để core experience hoạt động có ý nghĩa hay không;
+- có cần giảm hoặc điều chỉnh dataset để phù hợp nguồn lực hay không.
+
+---
+
+## 14. Initial Data Direction
+
+Team hiện định hướng tách dữ liệu khỏi HTML và lưu dưới dạng JSON.
+
+Cấu trúc dự kiến:
+
+```text
+data/
+├── periods.json
+├── events.json
+├── people.json
+├── places.json
+├── cultures.json
+└── relations.json
+```
+
+Các entity dự kiến được liên kết bằng ID.
+
+Cấu trúc này được xem là **technical baseline tạm thời** và phải tiếp tục được validate bằng:
+
+- sample dataset;
+- Dynamic Detail Page prototype;
+- Timeline prototype;
+- Knowledge Graph prototype;
+- Search / Filter prototype.
+
+> **Status:** Provisional Technical Direction
+
+---
+
+## 15. Assumption Register
 
 Các assumption dưới đây chưa được xem là fact hoặc requirement.
 
@@ -329,33 +463,34 @@ Các assumption dưới đây chưa được xem là fact hoặc requirement.
 |---|---|---|---|
 | A-01 | Người dùng gặp khó khăn khi nội dung lịch sử được trình bày thành các bài riêng biệt | User Research / Competitive Research | Unvalidated |
 | A-02 | Liên kết các entity giúp trải nghiệm khám phá tốt hơn | User Research / Prototype | Unvalidated |
-| A-03 | Timeline giúp người dùng hiểu quan hệ thời gian tốt hơn | Prototype / User Feedback | Unvalidated |
-| A-04 | Exploration Route mang lại giá trị cho quá trình khám phá | User Research / Competitive Research | Unvalidated |
-| A-05 | Khối lượng dữ liệu cần thiết và công sức nhập/chuẩn hóa dữ liệu nằm trong khả năng của team | Data Sampling / Effort Estimation | Unvalidated |
+| A-03 | Event Timeline giúp người dùng hiểu quan hệ thời gian tốt hơn | Prototype / User Feedback | Unvalidated |
+| A-04 | Knowledge Graph giúp người dùng hiểu relationship giữa các entity và hỗ trợ khám phá | Prototype / User Feedback | Unvalidated |
+| A-05 | Dataset baseline có thể được thu thập, biên soạn và chuẩn hóa trong khả năng của team | Data Sampling / Effort Estimation | Unvalidated |
 | A-06 | Có nguồn dữ liệu lịch sử và văn hóa đủ đáng tin cậy để xây dựng nội dung | Source Review / Data Research | Unvalidated |
+| A-07 | Dynamic Detail Page và shared JSON data giúp giảm đáng kể công sức duy trì nội dung | Prototype / Technical Evaluation | Unvalidated |
 
 ---
 
-## 14. Open Questions
+## 16. Open Questions
 
 | ID | Question | Owner | Status |
 |---|---|---|---|
 | Q-01 | Primary User thực sự là ai? | Team | Open |
 | Q-02 | User hiện tìm hiểu lịch sử và văn hóa như thế nào? | Team | Open |
 | Q-03 | Các sản phẩm hiện tại đã giải quyết việc liên kết nội dung đến mức nào? | Team | Open |
-| Q-04 | Timeline có thực sự giải quyết pain point không? | Team | Open |
-| Q-05 | Exploration Route có thực sự mang lại giá trị không? | Team | Open |
-| Q-06 | Map có cần thiết hay chỉ hấp dẫn về mặt hình thức? | Team | Open |
-| Q-07 | Dữ liệu lịch sử và văn hóa sẽ được lấy từ đâu? | Team | Open |
+| Q-04 | Event Timeline có thực sự giải quyết pain point không? | Team | Open |
+| Q-05 | Knowledge Graph có dễ hiểu và mang lại giá trị cho user không? | Team | Open |
+| Q-06 | Dữ liệu lịch sử và văn hóa sẽ được lấy từ đâu? | Team | Open |
+| Q-07 | Dataset baseline hiện tại có quá lớn so với nguồn lực không? | Team | Open |
 | Q-08 | Dữ liệu cần được chuẩn hóa như thế nào? | Team | Open |
-| Q-09 | Khối lượng dữ liệu tối thiểu nào đủ để trải nghiệm liên kết có ý nghĩa? | Team | Open |
-| Q-10 | Không có backend riêng thì dữ liệu và liên kết entity nên được tổ chức như thế nào? | Team | Open |
-| Q-11 | Scope nào phù hợp với team 3 người trong thời gian môn học? | Team | Open |
-| Q-12 | Cần xử lý vấn đề độ chính xác, góc nhìn lịch sử và nội dung nhạy cảm như thế nào? | Team | Open |
+| Q-09 | Relation density tối thiểu nào đủ để trải nghiệm liên kết có ý nghĩa? | Team | Open |
+| Q-10 | Cấu trúc JSON hiện tại có phù hợp với Dynamic Detail, Timeline, Graph, Search và Related Content không? | Team | Open |
+| Q-11 | Cần xử lý độ chính xác, nguồn tham khảo và các cách diễn giải lịch sử như thế nào? | Team | Open |
+| Q-12 | Scope nào thực tế nhất để hoàn thành đúng hạn với team 3 người? | Team | Open |
 
 ---
 
-## 15. Stakeholders
+## 17. Stakeholders
 
 | Stakeholder | Relationship | Interest / Contribution |
 |---|---|---|
@@ -365,7 +500,7 @@ Các assumption dưới đây chưa được xem là fact hoặc requirement.
 
 ---
 
-## 16. Team Model
+## 18. Team Model
 
 Nhóm vận hành theo mô hình **cross-functional**.
 
@@ -389,7 +524,7 @@ Mỗi thành viên có các focus area dựa trên thế mạnh và định hư�
 
 ---
 
-## 17. Project Tooling
+## 19. Project Tooling
 
 | Area | Tool |
 |---|---|
@@ -408,44 +543,49 @@ Mỗi công cụ có một vai trò riêng.
 
 Thông tin quan trọng không được tồn tại duy nhất trong Discord.
 
-Nếu một cuộc trao đổi tạo ra quyết định ảnh hưởng đến product, technical direction hoặc process, kết quả cuối cùng phải được cập nhật vào tài liệu hoặc hệ thống quản lý tương ứng.
+Nếu một cuộc trao đổi tạo ra decision ảnh hưởng đến product, technical direction hoặc process, kết quả cuối cùng phải được cập nhật vào tài liệu hoặc hệ thống quản lý tương ứng.
+
+Task assignment, deadline và trạng thái thực thi được quản lý trên **Jira**, không duy trì song song trong Project Intake.
 
 ---
 
-## 18. Initial Dependencies
+## 20. Initial Dependencies
 
 | Dependency | Current Status | Why It Matters |
 |---|---|---|
-| Nguồn dữ liệu lịch sử và văn hóa | Unconfirmed | Ảnh hưởng trực tiếp đến khả năng xây dựng entity và relation |
+| Nguồn dữ liệu lịch sử và văn hóa | Unconfirmed | Ảnh hưởng trực tiếp đến khả năng xây dựng entity và relationship |
 | Nguồn hình ảnh / media | Unconfirmed | Ảnh hưởng UI, content quality và copyright |
-| Public API / map service nếu sử dụng | Optional / Unconfirmed | Có thể ảnh hưởng technical approach và external dependency |
+| Data model / relationship model | Provisional | Là nền tảng dùng chung cho Timeline, Graph, Search, Detail và Related Content |
 | Deployment platform | Unconfirmed | Cần xác định trước release |
-| Lecturer feedback | Available when needed | Có thể ảnh hưởng scope hoặc định hướng môn học |
+| Lecturer feedback | Available when needed | Có thể ảnh hưởng scope hoặc technical direction |
+
+Historical Map đã bị loại khỏi current scope nên project hiện **không phụ thuộc Map API**.
 
 ---
 
-## 19. Initial Risk Register
+## 21. Initial Risk Register
 
 Risk được ưu tiên theo **Impact** và mức độ ảnh hưởng đến viability của concept.
 
 | Priority | ID | Risk / Concern | Impact | Initial Response |
 |---|---|---|---|---|
-| Critical | R-01 | Không có đủ dữ liệu đúng, đáng tin cậy và đủ liên kết để tạo trải nghiệm khám phá có ý nghĩa | Concept cốt lõi có thể không hoạt động dù UI hoàn chỉnh | Research nguồn dữ liệu sớm, lấy sample dataset và kiểm tra độ dày của relation |
-| High | R-02 | Khối lượng nhập, chuẩn hóa và liên kết dữ liệu vượt quá khả năng của team 3 người | Có thể chiếm phần lớn thời gian development | Giới hạn dataset, xác định minimum viable content và estimate effort sớm |
-| High | R-03 | Scope vượt quá nguồn lực của team | Ảnh hưởng tiến độ và chất lượng | Dùng provisional baseline, MoSCoW và cắt Could Have trước |
-| High | R-04 | Nội dung lịch sử có sai sót, thiếu nguồn, thiên lệch hoặc liên quan chủ đề nhạy cảm | Ảnh hưởng độ tin cậy của sản phẩm | Xác định source policy, lưu citation và review nội dung quan trọng |
-| Medium | R-05 | Hình ảnh hoặc media không có quyền sử dụng phù hợp | Có thể phải thay asset muộn | Ưu tiên nguồn có license rõ ràng và lưu attribution |
-| Medium | R-06 | Một số capability tạo technical complexity cao trong Vanilla Web | Có thể gây chậm tiến độ | Technical spike trước khi commit feature vào scope |
-| Medium | R-07 | Mức sẵn sàng và thời gian của thành viên không đồng đều | Có thể tạo bottleneck hoặc workload imbalance | Theo dõi workload, cross-review và redistribute task khi cần |
-| Medium | R-08 | Product direction dựa quá nhiều vào assumption chưa kiểm chứng | Có nguy cơ xây feature không giải quyết nhu cầu | Timebox Discovery và ưu tiên validate assumption có impact cao |
+| Critical | R-01 | Không có đủ dữ liệu đúng, đáng tin cậy và đủ relationship để tạo trải nghiệm khám phá có ý nghĩa | Core concept có thể không hoạt động dù UI hoàn chỉnh | Research nguồn dữ liệu sớm, xây sample dataset và kiểm tra relation density |
+| High | R-02 | Khối lượng thu thập, biên soạn, chuẩn hóa và liên kết dữ liệu vượt quá khả năng của team 3 người | Có thể chiếm phần lớn thời gian project | Validate dataset baseline sớm và giảm content scope nếu cần |
+| High | R-03 | Knowledge Graph tự triển khai bằng Vanilla JavaScript tạo technical complexity cao | Có thể gây chậm tiến độ hoặc interaction không ổn định | Technical spike với sample graph trước khi commit implementation đầy đủ |
+| High | R-04 | Scope vượt quá nguồn lực của team | Ảnh hưởng tiến độ và chất lượng | Bảo vệ Core Baseline, hoãn Deferred feature và giảm supporting scope trước |
+| High | R-05 | Nội dung lịch sử có sai sót, thiếu nguồn, thiên lệch hoặc liên quan chủ đề nhạy cảm | Ảnh hưởng độ tin cậy của sản phẩm | Xác định source policy, lưu citation và review nội dung quan trọng |
+| Medium | R-06 | Hình ảnh hoặc media không có quyền sử dụng phù hợp | Có thể phải thay asset muộn | Ưu tiên nguồn có license rõ ràng và lưu attribution |
+| Medium | R-07 | Data model ban đầu không hỗ trợ tốt các capability dùng chung | Có thể gây refactor lớn khi development | Validate bằng sample dataset và prototype trước |
+| Medium | R-08 | Mức sẵn sàng và thời gian của thành viên không đồng đều | Có thể tạo bottleneck hoặc workload imbalance | Theo dõi workload trên Jira, cross-review và redistribute task khi cần |
+| Medium | R-09 | Product direction dựa quá nhiều vào assumption chưa kiểm chứng | Có nguy cơ xây feature không giải quyết nhu cầu | Timebox Discovery và ưu tiên validate assumption có impact cao |
 
 Các risk cần theo dõi lâu dài sẽ được duy trì tại [[Risk Register]].
 
 ---
 
-## 20. Discovery Timebox
+## 22. Discovery Timebox
 
-Discovery được thực hiện theo timebox để tránh kéo dài research mà không tạo ra quyết định.
+Discovery được thực hiện theo timebox để tránh kéo dài research mà không tạo ra decision.
 
 ### Timebox
 
@@ -460,64 +600,74 @@ Trong timebox này, team ưu tiên kiểm chứng những assumption có ảnh h
 - Primary User;
 - current behavior;
 - pain point;
-- motivation khi tiếp cận lịch sử và văn hóa.
+- motivation khi tiếp cận lịch sử và văn hóa;
+- nhu cầu đối với Timeline, relationship và connected exploration.
 
 #### Competitive & Experience
 
-Benchmark sớm các sản phẩm/nền tảng có cách tổ chức nội dung hoặc khám phá tương tự, ví dụ:
+Benchmark sớm các sản phẩm/nền tảng có cách tổ chức hoặc liên kết nội dung tương tự, ví dụ:
 
 - encyclopedia / knowledge platforms;
 - history and culture websites;
 - museum / tourism platforms;
-- map-based experiences;
-- timeline-based experiences.
+- timeline-based experiences;
+- graph / related-content experiences.
 
-Mục tiêu không phải chứng minh project “khác hoàn toàn”, mà xác định:
+Mục tiêu là xác định:
 
 - vấn đề nào đã được giải quyết;
 - pattern nào đã tồn tại;
+- cách các sản phẩm khác thể hiện relationship;
 - khoảng trống nào còn đáng theo đuổi;
 - concept nào không cần tự phát minh lại.
 
 #### Data & Technical
 
-- nguồn dữ liệu;
-- minimum viable dataset;
+Ưu tiên cao nhất:
+
+- source availability;
+- source reliability;
+- dataset baseline;
 - relation density;
-- effort nhập và chuẩn hóa dữ liệu;
-- data model;
-- technical feasibility;
-- giới hạn của client-side architecture.
+- effort thu thập và chuẩn hóa dữ liệu;
+- JSON data model;
+- Dynamic Detail feasibility;
+- Event Timeline feasibility;
+- Knowledge Graph feasibility;
+- Search / Filter feasibility.
 
 ### Discovery Exit
 
-Discovery kết thúc khi team có đủ evidence để đưa ra quyết định về:
+Discovery kết thúc khi team có đủ evidence để đưa ra decision về:
 
 - Primary User;
 - Problem Statement;
 - Product Direction;
-- provisional scope được giữ, sửa hoặc loại;
+- Core Baseline được giữ, sửa hoặc loại;
 - minimum viable dataset;
 - data strategy;
 - technical direction;
-- các assumption quan trọng được Validated / Invalidated / Deferred.
+- các assumption quan trọng được **Validated / Invalidated / Deferred**.
 
 Chi tiết kế hoạch và ownership được quản lý tại [[Discovery Overview]].
 
 ---
 
-## 21. Intake Completion Criteria
+## 23. Intake Completion Criteria
 
 Project Intake được xem là hoàn thành khi:
 
-- [ ] Team thống nhất về project context và initial objective.
+- [ ] Team thống nhất project context và initial objective.
 - [ ] Các requirement và constraint đã biết được ghi nhận.
+- [ ] Các decision từ Meeting #1 đã được phản ánh chính xác.
+- [ ] Content Scope 968–1400 đã được thống nhất làm baseline.
+- [ ] Core Baseline đã được thống nhất.
+- [ ] Historical Map đã được ghi nhận là out of current scope.
+- [ ] Dataset baseline đã được ghi nhận.
 - [ ] Initial Target Audience Hypothesis đã được xác định.
 - [ ] Initial Problem Hypothesis đã được xác định.
 - [ ] Initial Product Hypothesis đã được xác định.
-- [ ] Provisional Planning Scope đã được thống nhất.
-- [ ] Preliminary Out of Scope đã được thống nhất.
-- [ ] Assumption và fact đã được phân biệt rõ.
+- [ ] Assumption và confirmed decision đã được phân biệt rõ.
 - [ ] Các Open Question quan trọng đã được ghi nhận.
 - [ ] Team Model và Project Tooling đã được thống nhất.
 - [ ] Data risk đã được xác định là risk ưu tiên cao nhất.
@@ -530,7 +680,7 @@ Khi các điều kiện cần thiết được đáp ứng:
 
 ---
 
-## 22. Approval
+## 24. Approval
 
 | Member | Review Status | Reviewed On |
 |---|---|---|
