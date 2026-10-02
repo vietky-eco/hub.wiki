@@ -1,5 +1,4 @@
 **IE104 Project Wiki**  
-Official internal documentation for the project  
+Internal documentation for the IE104 Project
 
-Project Team:
-Trần Đức Mạnh · Võ Hữu Bảo Long · Phạm Đại Quốc Nguyên
+Project Team: Trần Đức Mạnh - Võ Hữu Bảo Long - Phạm Đại Quốc Nguyên
