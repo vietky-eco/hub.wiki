@@ -1,5 +1,3 @@
-# Project Intake
-
 > **Project:** Website khám phá lịch sử và văn hóa Việt Nam  
 > **Course:** IE104 – Internet và Công nghệ Web  
 > **Status:** In Review  
