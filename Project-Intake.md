@@ -479,130 +479,117 @@ Các candidate dependency cần được kiểm tra trong Discovery:
 
 ---
 
-## 20. Initial Risks
+## 20. Initial Risks & Concerns
 
-Risk Assessment chính thức chưa được thực hiện.
+Ở thời điểm Project Intake, team chưa thực hiện Risk Assessment đầy đủ.
 
-Các nhóm risk cần được đánh giá trong Discovery:
+Tuy nhiên, một số vấn đề cần được đặc biệt chú ý trong Discovery gồm:
 
-- scope;
-- data availability;
-- data reliability;
-- technical feasibility;
-- UI complexity;
-- time constraints;
-- workload distribution;
-- content accuracy.
-
-> **Status:** TBD during Discovery
-
-Các risk đã được xác nhận và cần theo dõi sẽ được quản lý tại [[Risk Register]].
-
----
-
-## 21. Discovery Handoff
-
-Project Intake chỉ xác định những research area cần được xử lý tiếp theo.
-
-Chi tiết về:
-
-- research questions;
-- workstream ownership;
-- research method;
-- expected output;
-- cross review;
-- synthesis process;
-
-được quản lý tại **[[Discovery Overview]]**.
-
-Các research track dự kiến gồm:
-
-- User & Problem Research;
-- Competitive & UX Research;
-- Data & Technical Research.
-
-Kết quả cuối cùng của Discovery sẽ được tổng hợp tại **[[Discovery Synthesis]]**.
-
----
-
-## 22. Decision Management
-
-Các quyết định khởi tạo đã được thống nhất trong quá trình setup project sẽ được ghi nhận và duy trì tại **[[Decision Log]]**.
-
-Project Intake không đóng vai trò là nguồn lưu trữ lâu dài cho toàn bộ decision của project.
-
-Những decision ảnh hưởng đến:
-
-- product direction;
-- scope;
-- technical approach;
-- project process;
-- tooling;
-
-cần được cập nhật vào Decision Log khi được team thống nhất.
-
----
-
-## 23. Immediate Action Items
-
-| ID | Action | Owner | Output |
+| ID | Risk / Concern | Why It Matters | Next Step |
 |---|---|---|---|
-| ACT-01 | Hoàn thiện và review Project Intake | Team | Approved Project Intake |
-| ACT-02 | Thiết lập Discovery documentation | Team | [[Discovery Overview]] |
-| ACT-03 | Chuẩn bị và phân chia Discovery workstreams | Team | Research plan |
-| ACT-04 | Bắt đầu Discovery Research | All | Research findings |
-| ACT-05 | Thực hiện Discovery Synthesis | All | [[Discovery Synthesis]] |
-| ACT-06 | Tổ chức Product Definition Workshop | All | Product Definition v0.1 |
+| R-01 | Scope có thể quá lớn với team 3 người | Nhiều capability đang được cân nhắc cùng lúc | Đánh giá và ưu tiên scope sau Discovery |
+| R-02 | Dữ liệu lịch sử và văn hóa có thể khó thu thập và chuẩn hóa | Data là nền tảng cho timeline, entity và exploration route | Research nguồn dữ liệu và data structure |
+| R-03 | Một số concept có thể vượt quá khả năng của Vanilla Web | Timeline, map và liên kết dữ liệu có thể tạo technical complexity | Thực hiện technical feasibility research |
+| R-04 | Product direction hiện vẫn dựa nhiều vào giả định | Primary User và problem chưa được validate | Thực hiện User & Problem Research |
+
+Các risk được xác nhận sau Discovery sẽ được quản lý tại [[Risk Register]].
 
 ---
 
-## 24. Open Project Information
+## 21. Discovery Focus
 
-| ID | Information | Status |
-|---|---|---|
-| O-01 | Group Number | TBD |
-| O-02 | Exact Submission Date | TBD |
-| O-03 | Exact Final Presentation Date | TBD |
-| O-04 | Final Project Schedule | TBD |
-| O-05 | Confirmed Data Sources | TBD |
-| O-06 | External Dependencies | TBD |
-| O-07 | Initial Risk Register | TBD |
-| O-08 | Final Out of Scope | TBD |
+Project Intake xác định các vấn đề cần được kiểm chứng trước khi team chốt Product Definition.
+
+Discovery sẽ tập trung vào ba hướng chính:
+
+### User & Problem
+
+- Primary User thực sự là ai?
+- Người dùng hiện tìm hiểu lịch sử và văn hóa như thế nào?
+- Problem mà project đang hướng tới có thực sự tồn tại không?
+- User cần một công cụ “học”, “tra cứu” hay “khám phá”?
+
+### Product & Experience
+
+- Timeline có thực sự mang lại giá trị?
+- Exploration Route có phù hợp với hành vi người dùng?
+- Map có cần thiết hay chỉ là feature hấp dẫn về mặt hình thức?
+- Các sản phẩm hiện tại đang tổ chức trải nghiệm khám phá như thế nào?
+
+### Data & Technical
+
+- Dữ liệu sẽ được lấy từ đâu?
+- Làm sao đảm bảo tính đáng tin cậy của nội dung?
+- Entity và relationship nên được tổ chức như thế nào?
+- Vanilla HTML/CSS/JavaScript có đủ để triển khai concept?
+- Scope nào phù hợp với nguồn lực hiện tại?
+
+Chi tiết kế hoạch và ownership được quản lý tại [[Discovery Overview]].
 
 ---
 
-## 25. Intake Exit Criteria
+## 22. Expected Outcome of Discovery
+
+Discovery phải cung cấp đủ cơ sở để team đưa ra các quyết định tiếp theo về:
+
+- Primary User;
+- validated Problem Statement;
+- Product Direction;
+- Core Capabilities;
+- MVP Scope;
+- Data Strategy;
+- Technical Direction.
+
+Kết quả Discovery sẽ là input cho:
+
+[[Product Definition]]
+
+và sau đó là:
+
+[[Requirements]] → [[Scope]] → [[UX Design]] / [[Technical Architecture]]
+
+---
+
+## 23. Next Step
+
+Sau khi Project Intake được review và thống nhất, project chuyển sang:
+
+**Discovery**
+
+Các bước tiếp theo:
+
+1. Thiết lập [[Discovery Overview]].
+2. Phân chia ba research workstream.
+3. Thực hiện research độc lập.
+4. Cross-review kết quả.
+5. Tổng hợp [[Discovery Synthesis]].
+6. Tổ chức Product Definition Workshop.
+
+Task chi tiết và deadline được quản lý trên Jira.
+
+---
+
+## 24. Intake Completion Criteria
 
 Project Intake được xem là hoàn thành khi:
 
-- [ ] Project context đã được team thống nhất.
-- [ ] Course requirements và constraints đã được ghi nhận.
-- [ ] Initial Project Objective đã rõ.
-- [ ] Initial Problem Hypothesis đã được ghi nhận.
-- [ ] Initial Product Hypothesis đã được ghi nhận.
-- [ ] Initial Scope Hypothesis đã được ghi nhận.
-- [ ] Assumptions đã được phân biệt với facts.
-- [ ] Open Questions đã được ghi nhận.
-- [ ] Team Model và Project Tooling đã được thống nhất.
-- [ ] Discovery handoff đã rõ.
-- [ ] Immediate Action Items đã có owner.
-- [ ] Tất cả thành viên đã review Project Intake.
+- [ ] Team thống nhất project context và initial objective.
+- [ ] Requirements và constraints của môn học đã được ghi nhận.
+- [ ] Initial hypotheses và assumptions đã được xác định.
+- [ ] Open Questions đã rõ.
+- [ ] Team model và tooling đã được thống nhất.
+- [ ] Các vấn đề cần Discovery giải quyết đã được xác định.
+- [ ] Tất cả thành viên đã review tài liệu.
 
-Khi các điều kiện cần thiết được đáp ứng:
+Khi hoàn tất:
 
-```text
-Project Intake
-     ↓
-  Approved
-     ↓
-  Discovery
-```
+**Project Intake → Approved → Discovery**
 
 ---
 
-## 26. Approval
+## 25. Approval
 
-| Member | Review Status |
+| Member | Status |
 |---|---|
 | Trần Đức Mạnh | Pending |
 | Võ Hữu Bảo Long | Pending |
