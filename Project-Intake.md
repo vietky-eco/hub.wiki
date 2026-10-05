@@ -686,6 +686,6 @@ Khi các điều kiện cần thiết được đáp ứng:
 |---|---|---|
 | Trần Đức Mạnh | Approved | 02/10/2026 |
 | Võ Hữu Bảo Long | Pending | — |
-| Phạm Đại Quốc Nguyên | Pending | — |
+| Phạm Đại Quốc Nguyên | Approved | 06/10/2026 |
 
 **Document Status:** In Review
