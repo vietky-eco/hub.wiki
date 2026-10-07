@@ -14,7 +14,7 @@ Quy trình được tinh chỉnh để phù hợp với quy mô nhỏ và mức 
     "primaryColor": "#ffffff",
     "primaryTextColor": "#111111",
     "primaryBorderColor": "#333333",
-    "lineColor": "#333333",
+    "lineColor": "#ffffff",
     "textColor": "#111111",
     "edgeLabelBackground": "#ffffff"
   }
