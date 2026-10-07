@@ -20,8 +20,10 @@ flowchart LR
     D -. "phát hiện vấn đề" .-> B
     E -. "cần điều chỉnh" .-> C
 
-    classDef step fill:#ffffff,stroke:#222222,color:#111111,stroke-width:1px;
+    classDef step fill:#FAFAFA,stroke:#333333,color:#222222,stroke-width:1px;
     class A,B,C,D,E,F step;
+
+    linkStyle default stroke:#333333,stroke-width:1px;
 ``` 
 
 ---
