@@ -7,25 +7,37 @@
 Quy trình được tinh chỉnh để phù hợp với quy mô nhỏ và mức kinh nghiệm hiện tại của nhóm, đồng thời vẫn giữ các đặc trưng cốt lõi của Agile/Scrum.
 
 ```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "background": "#ffffff",
+    "primaryColor": "#ffffff",
+    "primaryTextColor": "#111111",
+    "primaryBorderColor": "#333333",
+    "lineColor": "#333333",
+    "textColor": "#111111",
+    "edgeLabelBackground": "#ffffff"
+  }
+}}%%
+
 flowchart LR
     A["01. Khởi tạo"]
-    B["02. Tìm hiểu yêu cầu"]
-    C["03. Lập kế hoạch & thiết kế"]
+    B["02. Tìm hiểu<br/>yêu cầu"]
+    C["03. Lập kế hoạch<br/>& thiết kế"]
     D["04. Phát triển"]
-    E["05. Kiểm thử & hoàn thiện"]
-    F["06. Bàn giao & tổng kết"]
+    E["05. Kiểm thử &<br/>hoàn thiện"]
+    F["06. Bàn giao &<br/>tổng kết"]
 
     A --> B --> C --> D --> E --> F
 
     D -. "phát hiện vấn đề" .-> B
     E -. "cần điều chỉnh" .-> C
 
-    classDef step fill:#FAFAFA,stroke:#333333,color:#222222,stroke-width:1px;
+    classDef step fill:#ffffff,stroke:#333333,color:#111111,stroke-width:1px;
     class A,B,C,D,E,F step;
 
     linkStyle default stroke:#333333,stroke-width:1px;
-``` 
-
+```
 ---
 
 ## 1. Khởi tạo
