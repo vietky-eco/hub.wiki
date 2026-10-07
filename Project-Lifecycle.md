@@ -1,77 +1,140 @@
+# Project Lifecycle
+
 ## Tổng quan
 
-Trang này mô tả vòng đời dự án môn IE104, từ hình thành ý tưởng đến bàn giao sản phẩm. Mỗi giai đoạn có đầu ra rõ ràng để nhóm theo dõi tiến độ và đánh giá kết quả.
+**Cơ sở xây dựng:** Dự án áp dụng **Agile theo mô hình Lightweight Scrum**, kết hợp với các giai đoạn chính của **SDLC**. 
 
-## 1. Khởi tạo dự án
+Quy trình được tinh chỉnh để phù hợp với quy mô nhỏ và mức kinh nghiệm hiện tại của nhóm, đồng thời vẫn giữ các đặc trưng cốt lõi của Agile/Scrum.
 
-- Xác định vấn đề cần giải quyết và đối tượng người dùng.
-- Thống nhất mục tiêu, phạm vi và chức năng chính.
-- Phân công vai trò, trách nhiệm của từng thành viên.
+```mermaid
+flowchart LR
+    A["01. Khởi tạo"]
+    B["02. Tìm hiểu yêu cầu"]
+    C["03. Lập kế hoạch & thiết kế"]
+    D["04. Phát triển"]
+    E["05. Kiểm thử & hoàn thiện"]
+    F["06. Bàn giao & tổng kết"]
 
-**Đầu ra:** Mô tả đề tài, danh sách thành viên và phạm vi dự án.
+    A --> B --> C --> D --> E --> F
 
-## 2. Phân tích yêu cầu
+    D -. "phát hiện vấn đề" .-> B
+    E -. "cần điều chỉnh" .-> C
 
-- Thu thập và làm rõ nhu cầu người dùng.
-- Xác định yêu cầu chức năng và phi chức năng.
-- Viết các tình huống sử dụng và tiêu chí nghiệm thu.
-- Sắp xếp mức độ ưu tiên của các yêu cầu.
+    classDef step fill:#ffffff,stroke:#222222,color:#111111,stroke-width:1px;
+    class A,B,C,D,E,F step;
 
-**Đầu ra:** Tài liệu yêu cầu và danh sách công việc ban đầu.
+---
+
+## 1. Khởi tạo
+
+Xác định dự án sẽ làm gì, cho ai và giới hạn ban đầu của dự án.
+
+**Công việc chính**
+- Xác định vấn đề và đối tượng người dùng.
+- Thống nhất mục tiêu và phạm vi ban đầu.
+- Xác định các chức năng chính dự kiến.
+- Phân công vai trò trong nhóm.
+- Ghi lại những giả định hoặc vấn đề chưa rõ.
+
+**Đầu ra:** Mô tả dự án, phạm vi ban đầu và phân công nhóm.
+
+---
+
+## 2. Tìm hiểu và làm rõ yêu cầu
+
+Tìm hiểu xem người dùng thực sự cần gì và dự án nên giải quyết vấn đề như thế nào.
+
+**Công việc chính**
+- Tìm hiểu nhu cầu và khó khăn của người dùng.
+- Tham khảo các sản phẩm tương tự.
+- Kiểm tra tính khả thi của ý tưởng.
+- Xác định các yêu cầu quan trọng.
+- Loại bỏ hoặc điều chỉnh những chức năng vượt quá khả năng của nhóm.
+
+**Đầu ra:** Danh sách yêu cầu và phạm vi rõ hơn.
+
+---
 
 ## 3. Lập kế hoạch và thiết kế
 
-- Chia công việc thành các nhiệm vụ cụ thể.
-- Xác định người phụ trách, thời hạn và các mốc hoàn thành.
-- Thiết kế giao diện, dữ liệu và cấu trúc hệ thống.
-- Thống nhất công nghệ và quy trình làm việc.
+Chuyển yêu cầu thành các công việc cụ thể trước khi bắt đầu code.
 
-**Đầu ra:** Kế hoạch thực hiện, bản thiết kế và bảng phân công công việc.
+**Công việc chính**
+- Chia chức năng thành các task nhỏ.
+- Xác định mức độ ưu tiên.
+- Phân công người phụ trách.
+- Thiết kế luồng sử dụng và giao diện.
+- Xác định cấu trúc dữ liệu và cách tổ chức hệ thống.
+
+**Đầu ra:** Kế hoạch thực hiện, thiết kế và danh sách công việc.
+
+---
 
 ## 4. Phát triển
 
-- Triển khai các chức năng theo thứ tự ưu tiên.
-- Quản lý công việc bằng GitHub Issues và Projects.
-- Sử dụng nhánh riêng cho từng chức năng hoặc lỗi cần sửa.
-- Tạo Pull Request để các thành viên kiểm tra trước khi hợp nhất.
-- Cập nhật tài liệu khi có thay đổi.
+Triển khai các chức năng của sản phẩm theo kế hoạch.
 
-**Đầu ra:** Các chức năng đã triển khai và mã nguồn được quản lý trên GitHub.
+**Công việc chính**
+- Thực hiện từng task theo mức độ ưu tiên.
+- Quản lý source code bằng GitHub.
+- Tách branch cho các thay đổi cần thiết.
+- Kiểm tra thay đổi trước khi merge.
+- Cập nhật tài liệu khi có quyết định quan trọng.
+
+**Đầu ra:** Các chức năng đã được triển khai và source code được quản lý rõ ràng.
+
+---
 
 ## 5. Kiểm thử và hoàn thiện
 
-- Kiểm tra các chức năng theo tiêu chí nghiệm thu.
-- Kiểm tra luồng sử dụng, giao diện và dữ liệu đầu vào.
-- Ghi nhận lỗi, phân công xử lý và kiểm tra lại sau khi sửa.
-- Đối chiếu sản phẩm với phạm vi và yêu cầu ban đầu.
+Kiểm tra sản phẩm trước khi bàn giao hoặc trình bày.
 
-**Đầu ra:** Kết quả kiểm thử, danh sách lỗi và phiên bản hoàn thiện.
+**Công việc chính**
+- Kiểm tra chức năng và các luồng sử dụng chính.
+- So sánh kết quả với yêu cầu ban đầu.
+- Ghi nhận và sửa lỗi.
+- Kiểm tra lại sau khi sửa.
+- Hoàn thiện giao diện và nội dung cần thiết.
 
-## 6. Bàn giao và báo cáo
+**Đầu ra:** Phiên bản ổn định của sản phẩm và danh sách lỗi đã xử lý.
 
-- Chuẩn bị phiên bản dùng để trình bày và bàn giao.
-- Hoàn thiện hướng dẫn cài đặt, chạy và sử dụng.
-- Tổng hợp báo cáo, phân công đóng góp và nội dung thuyết trình.
-- Thực hiện demo các chức năng chính.
+---
 
-**Đầu ra:** Mã nguồn, sản phẩm, tài liệu hướng dẫn và báo cáo cuối kỳ.
+## 6. Bàn giao và tổng kết
 
-## 7. Tổng kết
+Chuẩn bị sản phẩm cuối cùng và đánh giá quá trình thực hiện.
 
-- Đánh giá mức độ hoàn thành mục tiêu.
-- Tổng hợp những khó khăn và cách giải quyết.
-- Rút kinh nghiệm về phối hợp nhóm và quản lý thời gian.
-- Đề xuất hướng phát triển tiếp theo.
+**Công việc chính**
+- Chuẩn bị phiên bản dùng để demo.
+- Hoàn thiện tài liệu cài đặt và sử dụng.
+- Chuẩn bị báo cáo và slide.
+- Tổng hợp phần đóng góp của các thành viên.
+- Ghi lại những vấn đề đã gặp và bài học kinh nghiệm.
 
-**Đầu ra:** Tổng kết dự án và danh sách cải tiến.
+**Đầu ra:** Sản phẩm hoàn chỉnh, tài liệu và báo cáo dự án.
 
-## Quy ước theo dõi công việc
+---
 
-| Trạng thái | Ý nghĩa |
+## Theo dõi công việc
+
+Workflow chi tiết của nhóm sẽ được thống nhất và cập nhật sau.
+
+Ở mức cơ bản, mỗi công việc nên có:
+
+| Nội dung | Ý nghĩa |
 |---|---|
-| Todo | Công việc đã xác định, chưa bắt đầu |
-| In Progress | Đang thực hiện |
-| In Review | Chờ kiểm tra hoặc góp ý |
-| Done | Đã đáp ứng tiêu chí hoàn thành |
+| Người phụ trách | Ai chịu trách nhiệm chính |
+| Mô tả | Cần làm gì |
+| Tiêu chí hoàn thành | Khi nào có thể xem là xong |
+| Trạng thái | Todo / In Progress / In Review / Done |
 
-Mỗi công việc cần có người phụ trách, mô tả yêu cầu và tiêu chí hoàn thành. Các thay đổi ảnh hưởng đến phạm vi hoặc thời hạn cần được nhóm thống nhất và cập nhật vào kế hoạch.
+Một công việc chỉ nên được xem là hoàn thành khi đã đáp ứng yêu cầu và được kiểm tra.
+
+---
+
+## Nguyên tắc chung
+
+- Ưu tiên hoàn thành đúng phạm vi trước khi thêm chức năng mới.
+- Khi có vấn đề chưa rõ, cần trao đổi trước khi triển khai.
+- Các thay đổi lớn về yêu cầu hoặc phạm vi cần được nhóm thống nhất.
+- Tài liệu phải phản ánh những quyết định thực tế của dự án.
