@@ -1,35 +1,24 @@
-## Project
+### Bắt đầu
 
 - [[Home]]
+- [[Team Workflow]]
+- [[Templates]]
+
+### Dự án & sản phẩm
+
 - [[Project Intake]]
+- [[Product Specification]]
 - [[Project Lifecycle]]
 - [[Decision Log]]
 - [[Risk Register]]
 
-## Discovery
+### Nghiên cứu & thiết kế
 
-- [[Discovery Overview]]
-- [[User and Problem Research]]
-- [[Competitive and UX Research]]
-- [[Data and Technical Research]]
-- [[Discovery Synthesis]]
-
-## Product
-
-- [[Product Definition]]
-- [[Requirements]]
-- [[Scope]]
-
-## Design & Technical
-
+- [[Discovery]]
 - [[UX Design]]
-- [[Technical Architecture]]
-- [[Data Model]]
+- [[Technical Design]]
 
-## Process
+### Kiểm tra & bàn giao
 
-- [[Development Workflow]]
-- [[Git Workflow]]
-- [[Sprint Process]]
 - [[Testing and QA]]
-- [[Release Process]]
+- [[Release Checklist]]
