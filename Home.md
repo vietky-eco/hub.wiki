@@ -1,102 +1,43 @@
 # IE104 Project Wiki
 
-Tài liệu nội bộ của đồ án:
+**Đồ án môn học:** IE104 – Internet và Công nghệ Web  
+**Sản phẩm nhóm thực hiện:** Website khám phá lịch sử và văn hóa Việt Nam  
+**Mô hình hoạt động:** Agile theo hướng Scrum-inspired cho nhóm 3 người.
 
-**Website khám phá lịch sử và văn hóa Việt Nam**
+**Mục tiêu đồ án:** xây dựng, demo và báo cáo một website đáp ứng yêu cầu môn IE104. Yêu cầu và tiêu chí cụ thể cần đối chiếu với IE104 Project Guide.
 
-Wiki này là chuẩn tham chiếu chính thức của project, dùng để đảm bảo toàn bộ team duy trì cùng một định hướng, cách hiểu và phương thức làm việc trong suốt vòng đời dự án.
+**Định hướng website:** cho phép người dùng khám phá mối liên hệ giữa thời kỳ, sự kiện, nhân vật, địa danh và nội dung văn hóa. Đây là hướng sản phẩm nhóm chọn để thực hiện đồ án, cần được kiểm chứng và điều chỉnh trong phạm vi học kỳ.
 
-> **Project Objective:** Xây dựng một website hỗ trợ người dùng khám phá lịch sử và văn hóa Việt Nam thông qua các mối liên hệ giữa thời kỳ, sự kiện, nhân vật, địa danh và nội dung văn hóa.
+## Đọc từ đâu
 
----
+1. [[Team Workflow]] — cách làm việc hằng tuần, review và điều kiện Done.
+2. [[Project Intake]] — mục tiêu, scope và rủi ro ban đầu.
+3. [[Project Lifecycle]] — vòng đời đồ án và các hoạt động SDLC.
+4. [[Templates]] — mẫu Jira issue, branch và commit.
 
-## Project
+Làm việc hằng tuần: mở [[Team Workflow]] và Jira. Các trang khác để tra cứu khi cần.
 
-- [[Project Intake]]
-- [[Project Lifecycle]]
-- [[Decision Log]]
-- [[Risk Register]]
+## Nguồn thông tin chính
 
-## Discovery
-
-- [[Discovery Overview]]
-- [[User and Problem Research]]
-- [[Competitive and UX Research]]
-- [[Data and Technical Research]]
-- [[Discovery Synthesis]]
-
-## Product
-
-- [[Product Definition]]
-- [[Requirements]]
-- [[Scope]]
-
-## Design & Technical
-
-- [[UX Design]]
-- [[Technical Architecture]]
-- [[Data Model]]
-
-## Process
-
-- [[Development Workflow]]
-- [[Git Workflow]]
-- [[Sprint Process]]
-- [[Testing and QA]]
-- [[Release Process]]
-
----
-
-## Current Status
-
-**Current Phase:** Project Intake  
-**Next Phase:** Discovery
-
-### Current Priorities
-
-- Hoàn thiện Project Intake
-- Thiết lập project documentation
-- Chuẩn bị Discovery Research
-- Phân chia research workstream
-- Bắt đầu Discovery
-
----
-
-## Documentation Status
-
-| Area | Status |
+| Thông tin | Nơi cập nhật chính |
 |---|---|
-| Project Intake | In Progress |
-| Discovery | Planned |
-| Product | Not Started |
-| Design & Technical | Not Started |
-| Process | Planned |
+| Backlog, thứ tự ưu tiên, Sprint Goal, issue, Acceptance Criteria, assignee, trạng thái, blocker, bug | Jira |
+| Source code, branch, commit, PR, review, kết quả kiểm tra và merge | GitHub source repository |
+| Định hướng sản phẩm, phạm vi ở mức tổng quan, quy tắc làm việc, Definition of Done và quyết định còn hiệu lực | GitHub Wiki này |
+| Thiết kế giao diện và prototype | Figma |
+| Hướng dẫn môn học và tài liệu gốc | Project Hub Repository |
+| Báo cáo, slide, video và file nộp môn học | Google Drive/Docs |
+| Trao đổi nhanh | Discord; quyết định cuối cùng phải được cập nhật ở nơi chính tương ứng |
 
----
+Mỗi thông tin chỉ cập nhật ở một nơi chính; nơi khác đặt link. Requirement và Acceptance Criteria của từng việc nằm ở Jira, không chép vào Wiki.
 
-## Team
-Nhóm làm việc theo hướng **cross-functional**: các thành viên cùng tham gia research, planning, development, review và testing.  
-Mỗi người có một số mảng ưu tiên dựa trên thế mạnh, nhưng không phải giới hạn phạm vi công việc.
+**Link công cụ:** bổ sung URL Jira, GitHub source repository, Figma và Project Hub tại đây khi nhóm có link chính xác.
 
-| Thành viên | Focus Area / Strengths |
-|---|---|
-| Trần Đức Mạnh | Project Coordination / Product & BA / DevOps |
-| Võ Hữu Bảo Long | Application Logic / Data Dev / Technical Implementation |
-| Phạm Đại Quốc Nguyên | Frontend Dev / UIUX Designer / QA & Technical Review |
----
+## Thiết lập trước sprint đầu
 
-## Project Resources
+1. Nhóm chỉ định đầu mối sản phẩm và người điều phối; một người có thể kiêm hai trách nhiệm. Ghi người phụ trách ở Jira khi project được tạo.
+2. Tạo backlog Jira với các trạng thái trong [[Team Workflow]], rồi nhập vài việc kiểm chứng ưu tiên từ [[Project Intake]].
+3. Tạo source repository và thống nhất nhánh mặc định; mọi thay đổi code đi qua PR và một đồng đội review.
+4. Gắn link Jira, repository, Figma và IE104 Project Guide vào trang này khi chúng tồn tại.
 
-- Project Hub Repository
-- Source Repository
-- Jira Board
-- Figma
-- Google Drive
-- Discord
-
-> Các link sẽ được cập nhật sau khi từng workspace được thiết lập hoàn chỉnh.
-
----
-
-**Wiki Owner:** Trần Đức Mạnh  
-**Last Updated:** 02/10/2026
+Đây là việc thiết lập một lần, không phải checklist phải lặp mỗi sprint.
