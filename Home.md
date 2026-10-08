@@ -27,11 +27,7 @@ Làm việc hằng tuần: mở [[Team Workflow]] và Jira. Các trang khác đ�
 | Thiết kế giao diện và prototype | Figma |
 | Hướng dẫn môn học và tài liệu gốc | Project Hub Repository |
 | Báo cáo, slide, video và file nộp môn học | Google Drive/Docs |
-| Trao đổi nhanh | Discord; quyết định cuối cùng phải được cập nhật ở nơi chính tương ứng |
-
-Mỗi thông tin chỉ cập nhật ở một nơi chính; nơi khác đặt link. Requirement và Acceptance Criteria của từng việc nằm ở Jira, không chép vào Wiki.
-
-**Link công cụ:** bổ sung URL Jira, GitHub source repository, Figma và Project Hub tại đây khi nhóm có link chính xác.
+| Trao đổi nhanh | Discord |
 
 ## Thiết lập trước sprint đầu
 
