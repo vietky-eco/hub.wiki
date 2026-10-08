@@ -1,5 +1,3 @@
-# Project Intake
-
 **Dự án:** Website khám phá lịch sử và văn hóa Việt Nam  
 **Môn học:** IE104 – Internet và Công nghệ Web  
 **Mục đích trang:** Ghi lại bối cảnh, quyết định và giả thuyết **ban đầu** để nhóm bắt đầu học và làm. Đây không phải đặc tả yêu cầu cố định hoặc cổng phê duyệt trước Discovery.
