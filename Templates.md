@@ -55,17 +55,29 @@ Ví dụ: “Timeline hiển thị năm 1054 trước năm 1010”; kết quả 
 
 ## 2. Branch
 
-**Mẫu:** `loai/MA-ISSUE-ten-ngan`  
-**Ví dụ cho issue trên:** `feature/IE104-123-related-people`
+**Mẫu:** `loai/MA-ISSUE-ten-ngan`. `MA-ISSUE` là mã Jira thật; `ten-ngan` dùng chữ thường, không dấu, nối bằng `-`.
 
-`loai` dùng `feature` (chức năng), `fix` (lỗi), `docs` (tài liệu) hoặc `spike` (thử kỹ thuật). `ten-ngan` dùng chữ thường, không dấu, nối bằng `-`. Chỉ tạo branch khi cần sửa repository.
+| Loại branch | Dùng khi | Ví dụ |
+|---|---|---|
+| `feature` | Thêm hoặc cải thiện chức năng người dùng. | `feature/IE104-123-related-people` |
+| `fix` | Sửa lỗi đã phát hiện trong code hoặc dữ liệu. | `fix/IE104-124-timeline-order` |
+| `docs` | Chỉ sửa tài liệu trong repository, như README hoặc hướng dẫn chạy. | `docs/IE104-125-update-readme` |
+| `spike` | Thử một hướng kỹ thuật để trả lời câu hỏi trước khi chốt cách triển khai. | `spike/IE104-126-graph-prototype` |
+
+Chỉ tạo branch khi issue cần sửa repository. Công việc nghiên cứu chỉ ghi kết luận trong Jira/[[Discovery]] thì không cần branch.
 
 ## 3. Commit
 
-**Mẫu:** `loai: thay doi cu the (MA-ISSUE)`  
-**Ví dụ cho issue trên:** `feat: show related people on event page (IE104-123)`
+**Mẫu:** `loai: thay doi cu the (MA-ISSUE)`
 
-`loai` thường là `feat`, `fix`, `docs` hoặc `chore`. Ghi điều commit **đã thay đổi**; một issue có thể có nhiều commit. Chỉ thêm đoạn giải thích phía dưới khi tiêu đề chưa đủ rõ. Với chỉnh sửa rất nhỏ không thuộc issue nào, có thể bỏ mã issue.
+| Loại commit | Dùng khi | Ví dụ |
+|---|---|---|
+| `feat` | Commit thêm hành vi hoặc chức năng. | `feat: show related people on event page (IE104-123)` |
+| `fix` | Commit sửa một lỗi. | `fix: sort timeline events by year (IE104-124)` |
+| `docs` | Commit chỉ thay đổi tài liệu. | `docs: clarify local setup (IE104-125)` |
+| `chore` | Commit bảo trì cấu trúc hoặc công cụ, không đổi hành vi sản phẩm. | `chore: organize image assets (IE104-126)` |
+
+Chọn loại commit theo **nội dung thay đổi**, không bắt buộc trùng tên loại branch. Ghi điều commit đã thay đổi; một issue có thể có nhiều commit. Chỉ thêm đoạn giải thích phía dưới khi tiêu đề chưa đủ rõ. Với chỉnh sửa rất nhỏ không thuộc issue nào, có thể bỏ mã issue.
 
 ## 4. Pull Request
 
