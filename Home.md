@@ -14,8 +14,6 @@
 | Công nghệ | HTML, CSS, JavaScript thuần; backend không bắt buộc |
 | Đầu ra học phần | Website chạy được, GitHub repository và README, video demo, báo cáo, slide và file thông tin nhóm |
 
-Phạm vi và yêu cầu môn học: [[Project Intake]] · Hành vi sản phẩm: [[Product Specification]] · Đầu ra cần nộp: [[Release Checklist]]
-
 ## Source of truth
 
 | Nội dung | Docs |
