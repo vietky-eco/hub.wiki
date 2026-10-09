@@ -1,4 +1,4 @@
-## D-01–D-08 · Hướng sản phẩm — cần đối chiếu nguồn ([Biên bản ](https://docs.google.com/document/d/1Kzc3VTYBIP5q8s7pXQY-kbOb04r7b9ZaVd1Nt9e6Ilc/edit?usp=sharing))
+## D-01–D-08 · Hướng sản phẩm — 23/09/2026 ([Biên bản ](https://docs.google.com/document/d/1Kzc3VTYBIP5q8s7pXQY-kbOb04r7b9ZaVd1Nt9e6Ilc/edit?usp=sharing))
 
 | ID | Quyết định |
 |---|---|
