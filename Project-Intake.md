@@ -4,21 +4,14 @@
 
 ## 1. Source of Truth (SoT) và Decisions
 
-### Source of Truth
+### SoT cho bối cảnh ban đầu
 
-Mỗi loại thông tin có một nơi đối chiếu chính. Tài liệu đề xuất và biên bản họp là **căn cứ cho quyết định ban đầu**; yêu cầu hoặc phạm vi hiện hành được cập nhật ở trang tương ứng sau khi nhóm chốt thay đổi.
-
-| Loại thông tin | Nơi đối chiếu chính | Tình trạng link |
+| Điều cần đối chiếu | Tài liệu gốc | Tình trạng link |
 |---|---|---|
 | Yêu cầu và tiêu chí học phần | IE104 Project Guide | Chưa có trong Wiki |
 | Ý tưởng đề tài ban đầu | Initial Project Proposal | Chưa có trong Wiki |
 | Phản hồi của giảng viên | Lecturer Feedback | Chưa có trong Wiki |
-| Nội dung họp ngày 23/09/2026 | Meeting Minutes #1 | Chưa có trong Wiki |
-| Quyết định thay đổi phạm vi, yêu cầu hoặc cách làm chung | [[Decision Log]] | Có trang Wiki; link bằng chứng từng quyết định bổ sung khi có |
-| Hành vi sản phẩm hiện hành | [[Product Specification]] | Có trang Wiki |
-| Issue, người phụ trách và tiến độ | Jira | Chưa có link trong Wiki |
-
-Các tài liệu gốc được nhóm ghi là lưu ở Project Hub; URL chưa được gắn vào Wiki. Khi có link dùng chung, bổ sung vào bảng.
+| Nội dung họp ngày 23/09/2026 | Meeting #01 | Chưa có trong Wiki |
 
 ### Decisions đã ghi nhận
 
@@ -39,9 +32,9 @@ Nhóm muốn xây dựng một website cho phép người xem đi từ **thời 
 
 - **Giả thuyết về vấn đề:** nội dung lịch sử rời rạc có thể khiến người xem khó theo mạch thời gian và mối liên hệ giữa các nội dung.
 - **Giả thuyết về giải pháp:** Timeline, trang chi tiết dùng dữ liệu chung và liên kết nội dung có thể giúp người xem khám phá dễ hơn. Giá trị của Knowledge Graph cần được kiểm chứng.
-- **Người dùng chính:** chưa xác định. Học sinh, sinh viên và người trẻ quan tâm lịch sử là nhóm có thể tiếp cận để lấy phản hồi ban đầu, chưa mặc định là người dùng chính của sản phẩm.
+- **Giả thuyết về tệp người dùng chính:** Người trẻ và khách du lịch quan tâm đến lịch sử, văn hóa Việt Nam được xác định là nhóm người dùng trọng tâm dự kiến. Đồng thời hướng đến học sinh, sinh viên có nhu cầu học tập lịch sử Việt Nam. 
 
-Nhóm cũng muốn thử một hướng khác website nội dung thông thường và có thể dùng kết quả làm portfolio. Đó là động lực của nhóm, **chưa phải bằng chứng về nhu cầu người dùng**. Kết quả quan sát và phản hồi được ghi ở [[Discovery]].
+> Xuất phát từ mong muốn thử nghiệm một hướng tiếp cận khác với website nội dung thông thường, nhóm lựa chọn đề tài này. **Chưa phải bằng chứng về nhu cầu người dùng**. Kết quả quan sát và phản hồi sẽ được ghi ở [[Discovery]].
 
 ## 3. Phạm vi ban đầu
 
@@ -111,8 +104,3 @@ Mọi người có thể cùng nghiên cứu, thiết kế, phát triển, kiể
 
 Nhóm chưa ghi nhận ai chốt thứ tự ưu tiên backlog hoặc nhịp sprint. [[Team Workflow]] là quy ước đề xuất để bắt đầu và có thể được điều chỉnh khi nhóm thống nhất.
 
-## 7. Bắt đầu và cập nhật
-
-Trang này đủ dùng khi nhóm hiểu mục tiêu ban đầu, phân biệt giả thuyết với điều đã biết và chọn được vài việc kiểm chứng cụ thể. Việc hoàn thiện tài liệu **không chặn** nghiên cứu, prototype hoặc trao đổi với người dùng.
-
-Khi bằng chứng mới làm đổi mục tiêu, phạm vi, hướng dữ liệu hoặc cách làm chung, ghi **ngày, quyết định, lý do/bằng chứng và issue liên quan** ở [[Decision Log]], rồi cập nhật trang đang mô tả tình trạng hiện tại. Quyết định của từng task nằm ở Jira hoặc PR.
