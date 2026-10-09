@@ -1,6 +1,3 @@
-# Project Lifecycle
-
-Trang này mô tả **đồ án đi từ đề tài đến bản nộp**. Các hoạt động khám phá, thiết kế, phát triển và kiểm tra được lặp lại theo từng phần sản phẩm; bảng dưới không phải các giai đoạn phải hoàn tất lần lượt. Lịch và mốc cụ thể nằm ở [[Project-Plan|Project Plan]]; nhịp làm việc hằng tuần nằm ở [[Team-Workflow|Team Workflow]].
 
 ```mermaid
 flowchart TD
