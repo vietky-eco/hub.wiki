@@ -1,6 +1,4 @@
-## D-01–D-08 · Hướng sản phẩm — cần đối chiếu nguồn
-
-Link [biên bản họp lần 1](https://docs.google.com/document/d/1Kzc3VTYBIP5q8s7pXQY-kbOb04r7b9ZaVd1Nt9e6Ilc/edit?usp=sharing) hiện ghi chủ yếu về quy trình làm việc, **không thể hiện D-01–D-08**. Giữ các mục dưới đây để nhóm đối chiếu với đề xuất hoặc biên bản gốc; chưa trích dẫn link này làm căn cứ cho các quyết định phạm vi.
+## D-01–D-08 · Hướng sản phẩm — cần đối chiếu nguồn ([Biên bản ](https://docs.google.com/document/d/1Kzc3VTYBIP5q8s7pXQY-kbOb04r7b9ZaVd1Nt9e6Ilc/edit?usp=sharing))
 
 | ID | Quyết định |
 |---|---|
