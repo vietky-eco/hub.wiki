@@ -1,39 +1,27 @@
-# IE104 Project Wiki
+## Tổng quan
 
-**Đồ án môn học:** IE104 – Internet và Công nghệ Web  
-**Sản phẩm nhóm thực hiện:** Website khám phá lịch sử và văn hóa Việt Nam  
-**Mô hình hoạt động:** Agile theo hướng Scrum-inspired cho nhóm 3 người.
+- **Đồ án môn học:** IE104 – Internet và Công nghệ Web  
+- **Sản phẩm nhóm thực hiện:** Website khám phá lịch sử và văn hóa Việt Nam  
+- **Mô hình hoạt động:** Agile theo hướng Scrum-inspired cho nhóm 3 người.
+- **Mục tiêu đồ án:** xây dựng, demo và báo cáo một website đáp ứng yêu cầu môn IE104. Yêu cầu và tiêu chí cụ thể cần đối chiếu với IE104 Project Guide.
+- **Định hướng website:** cho phép người dùng khám phá mối liên hệ giữa thời kỳ, sự kiện, nhân vật, địa danh và nội dung văn hóa. Đây là hướng sản phẩm nhóm chọn để thực hiện đồ án, cần được kiểm chứng và điều chỉnh trong phạm vi học kỳ.
 
-**Mục tiêu đồ án:** xây dựng, demo và báo cáo một website đáp ứng yêu cầu môn IE104. Yêu cầu và tiêu chí cụ thể cần đối chiếu với IE104 Project Guide.
-
-**Định hướng website:** cho phép người dùng khám phá mối liên hệ giữa thời kỳ, sự kiện, nhân vật, địa danh và nội dung văn hóa. Đây là hướng sản phẩm nhóm chọn để thực hiện đồ án, cần được kiểm chứng và điều chỉnh trong phạm vi học kỳ.
-
-## Đọc từ đâu
-
-1. [[Team Workflow]] -- cách làm việc hằng tuần, review và điều kiện Done.
-2. [[Project Intake]] -- mục tiêu, scope và rủi ro ban đầu.
-3. [[Project Lifecycle]] -- vòng đời đồ án và các hoạt động SDLC.
-4. [[Templates]] -- mẫu Jira issue, branch và commit.
-
-Làm việc hằng tuần: mở [[Team Workflow]] và Jira. Các trang khác để tra cứu khi cần.
-
-## Nguồn thông tin chính
-
-| Thông tin | Nơi cập nhật chính |
+| Nội dung | Phạm vi hiện tại |
 |---|---|
-| Backlog, thứ tự ưu tiên, Sprint Goal, issue, Acceptance Criteria, assignee, trạng thái, blocker, bug | Jira |
-| Source code, branch, commit, PR, review, kết quả kiểm tra và merge | GitHub source repository |
-| Định hướng sản phẩm, phạm vi ở mức tổng quan, quy tắc làm việc, Definition of Done và quyết định còn hiệu lực | GitHub Wiki này |
-| Thiết kế giao diện và prototype | Figma |
-| Hướng dẫn môn học và tài liệu gốc | Project Hub Repository |
-| Báo cáo, slide, video và file nộp môn học | Google Drive/Docs |
-| Trao đổi nhanh | Discord |
+| Phạm vi lịch sử ban đầu | Đại Cồ Việt (968–1054) và Đại Việt (1054–1400) |
+| Increment đầu | Timeline → chi tiết sự kiện → nội dung liên quan, dùng dữ liệu mẫu |
+| Knowledge Graph | Thuộc Core Baseline nhóm chọn ban đầu; đề xuất làm prototype trước bản đầy đủ đang chờ nhóm quyết định |
+| Công nghệ | HTML, CSS, JavaScript thuần; backend không bắt buộc |
+| Đầu ra học phần | Website chạy được, GitHub repository và README, video demo, báo cáo, slide và file thông tin nhóm |
 
-## Thiết lập trước sprint đầu
+Phạm vi và yêu cầu môn học: [[Project Intake]] · Hành vi sản phẩm: [[Product Specification]] · Đầu ra cần nộp: [[Release Checklist]]
 
-1. Nhóm chỉ định đầu mối sản phẩm và người điều phối; một người có thể kiêm hai trách nhiệm. Ghi người phụ trách ở Jira khi project được tạo.
-2. Tạo backlog Jira với các trạng thái trong [[Team Workflow]], rồi nhập vài việc kiểm chứng ưu tiên từ [[Project Intake]].
-3. Tạo source repository và thống nhất nhánh mặc định; mọi thay đổi code đi qua PR và một đồng đội review.
-4. Gắn link Jira, repository, Figma và IE104 Project Guide vào trang này khi chúng tồn tại.
+## Source of truth
 
-Đây là việc thiết lập một lần, không phải checklist phải lặp mỗi sprint.
+| Nội dung | Docs |
+|---|---|
+| Bối cảnh, giả thuyết và phạm vi ban đầu | [[Project Intake]] |
+| Yêu cầu sản phẩm và điều còn cần làm rõ | [[Product Specification]] · [[Discovery]] |
+| Thiết kế giao diện và kỹ thuật | [[UX Design]] · [[Technical Design]] |
+| Cách làm việc và mẫu issue/PR | [[Team Workflow]] · [[Templates]] |
+| Kiểm tra và nộp bài | [[Testing and QA]] · [[Release Checklist]] |
