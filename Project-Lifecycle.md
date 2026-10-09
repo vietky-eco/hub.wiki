@@ -18,4 +18,5 @@ flowchart LR
 | Chọn việc, theo dõi và kiểm tra | Jira · [[Team Workflow]] · [[Testing and QA]] |
 | Mốc và bàn giao | [[Project Plan]] · [[Release-and-Handover|Release & Handover]] |
 
+
 Ngày thực hiện nằm ở [[Project Plan]]; quy trình một tuần nằm ở [[Team Workflow]].
