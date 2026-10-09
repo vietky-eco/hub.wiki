@@ -1,6 +1,6 @@
 ## 00. Home
 
-- [[Home|Project Overview & điều hướng]]
+- [[Home]]
 
 ## 01. Project Management
 
