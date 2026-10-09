@@ -1,20 +1,20 @@
-**Dự án:** Website khám phá lịch sử và văn hóa Việt Nam  
-**Môn học:** IE104 – Internet và Công nghệ Web  
-**Mục đích trang:** Ghi lại bối cảnh, quyết định và giả thuyết **ban đầu** để nhóm bắt đầu học và làm. Đây không phải đặc tả yêu cầu cố định hoặc cổng phê duyệt trước Discovery.
+## Tổng quan
 
+Ghi lại bối cảnh, quyết định và giả thuyết **ban đầu** để nhóm bắt đầu học và làm. Đây không phải đặc tả yêu cầu cố định hoặc cổng phê duyệt trước Discovery.
 
 ## 1. Điều đã biết và nguồn
 
-Nhóm đã đề xuất đề tài và nhận phản hồi từ giảng viên cho phép tiếp tục nghiên cứu, phát triển hướng này. Điều đó **không xác nhận toàn bộ feature hoặc scope**. Buổi họp nhóm ngày 23/09/2026 đã thống nhất một số hướng ban đầu về dữ liệu, tính năng và kỹ thuật.
+**Quyết định:** Nhóm đã đề xuất đề tài và nhận phản hồi từ giảng viên cho phép tiếp tục nghiên cứu, phát triển hướng này. 
+> Điều đó chưa đủ để **xác nhận toàn bộ feature hoặc scope**. 
 
-| Nguồn được bản Intake cũ nhắc tới | Vai trò | Kiểm chứng từ Wiki hiện tại |
+**Quyết định:** Buổi họp nhóm ngày 23/09/2026 đã thống nhất một số hướng ban đầu về dữ liệu, tính năng và kỹ thuật.
+
+| Nội dung | Vai trò | Docs |
 |---|---|---|
 | IE104 Project Guide | Yêu cầu môn học và tiêu chí đánh giá | Chưa có link/file trong Wiki |
 | Initial Project Proposal | Ý tưởng ban đầu | Chưa có link/file trong Wiki |
 | Lecturer Feedback | Cho phép tiếp tục hướng đề tài | Chưa có link/file trong Wiki |
-| Meeting Minutes #1, 23/09/2026 | Quyết định ban đầu của nhóm | Chưa có link/file trong Wiki |
-
-Các nguồn được nói là lưu ở Project Hub Repository; URL chưa được ghi trong Wiki. Những ràng buộc bên dưới là **điều bản Intake cũ ghi nhận**, cần đối chiếu với IE104 Project Guide khi có link chính thức.
+| Meeting #1, 23/09/2026 | Quyết định ban đầu của nhóm | Chưa có link/file trong Wiki |
 
 ### Ràng buộc học phần đã ghi nhận
 
