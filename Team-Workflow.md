@@ -1,4 +1,8 @@
-Quy trình này áp dụng Agile theo hướng **Scrum-inspired** cho nhóm 3 người. Jira quản lý backlog và tiến độ; GitHub quản lý code và Pull Request; Wiki giữ quy tắc chung. [[Project Lifecycle]] mô tả vòng đời đồ án.
+Quy trình này áp dụng Agile theo hướng **Scrum-inspired** cho nhóm 3 người. 
+- Jira quản lý backlog và tiến độ. 
+- GitHub quản lý code và Pull Request.
+- Wiki giữ quy tắc chung. 
+- [[Project Lifecycle]] mô tả vòng đời đồ án.
 
 **Đọc nhanh:** *Product Backlog* là danh sách việc được ưu tiên trong Jira; *Sprint Goal* là kết quả nhóm muốn đạt trong sprint; *Acceptance Criteria* là điều kiện kiểm tra một issue; *PR* là đề nghị đưa thay đổi từ branch vào nhánh mặc định để đồng đội review.
 
