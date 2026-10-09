@@ -11,7 +11,7 @@
 | Yêu cầu và tiêu chí học phần | [IE104 Project Guide](https://drive.google.com/file/d/1J92InOLdc_IEuGYv3qVu4UJ__Eo70k0f/view?usp=drive_link) | 
 | Ý tưởng đề tài ban đầu | Initial Project Proposal | 
 | Phản hồi của giảng viên | [Lecturer Feedback](https://drive.google.com/file/d/1zqraH8cuXq638RftCOO5rA8m38vH9Lxj/view?usp=drive_link) | 
-| Nội dung họp ngày 23/09/2026 | Meeting #01 | 
+| Nội dung họp ngày 23/09/2026 | [Meeting #01](https://docs.google.com/document/d/1Kzc3VTYBIP5q8s7pXQY-kbOb04r7b9ZaVd1Nt9e6Ilc/edit?usp=sharing) | 
 
 ### Decisions đã ghi nhận
 
