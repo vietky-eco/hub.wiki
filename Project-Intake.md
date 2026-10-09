@@ -6,12 +6,12 @@
 
 ### SoT cho bối cảnh ban đầu
 
-| Điều cần đối chiếu | Tài liệu gốc | Tình trạng link |
-|---|---|---|
-| Yêu cầu và tiêu chí học phần | IE104 Project Guide | Chưa có trong Wiki |
-| Ý tưởng đề tài ban đầu | Initial Project Proposal | Chưa có trong Wiki |
-| Phản hồi của giảng viên | Lecturer Feedback | Chưa có trong Wiki |
-| Nội dung họp ngày 23/09/2026 | Meeting #01 | Chưa có trong Wiki |
+| Source | Docs| 
+|---|---|
+| Yêu cầu và tiêu chí học phần | [IE104 Project Guide](https://drive.google.com/file/d/1J92InOLdc_IEuGYv3qVu4UJ__Eo70k0f/view?usp=drive_link) | 
+| Ý tưởng đề tài ban đầu | Initial Project Proposal | 
+| Phản hồi của giảng viên | Lecturer Feedback | 
+| Nội dung họp ngày 23/09/2026 | Meeting #01 | 
 
 ### Decisions đã ghi nhận
 
