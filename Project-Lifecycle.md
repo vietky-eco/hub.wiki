@@ -1,22 +1,21 @@
 
 ```mermaid
 flowchart LR
-    A[Định hướng ban đầu] --> B[Khám phá nhu cầu và rủi ro]
-    B --> C[Chọn phần nhỏ tiếp theo]
-    C --> D[Thiết kế, xây dựng, kiểm tra]
-    D --> E[Demo và lấy phản hồi]
+    A[Định hướng] --> B[Khám phá và đặc tả]
+    B --> C[Chọn việc trong Jira]
+    C --> D[Thiết kế, code, kiểm tra]
+    D --> E[Demo và phản hồi]
     E --> C
-    E -. Cần tìm hiểu thêm .-> B
-    E --> F[Bàn giao học phần]
+    E -. Cần kiểm chứng thêm .-> B
+    E --> F[Bàn giao]
 ```
 
-| Hoạt động | Nhóm cần làm gì? |
+| Hoạt động | Nơi ghi kết quả |
 |---|---|
-| Định hướng | Ghi mục tiêu, phạm vi ban đầu, ràng buộc và điểm cần xác nhận ở [[Project Intake]]. |
-| Khám phá và đặc tả | Kiểm tra nhu cầu, nguồn dữ liệu và tính khả thi; ghi kết luận ở [[Discovery]], cập nhật hành vi trong [[Product Specification]]. |
-| Chọn việc | Sắp Product Backlog trong Jira; làm rõ Acceptance Criteria của các issue sắp thực hiện và liên kết tới đặc tả. |
-| Làm sản phẩm | Thiết kế ở [[UX Design]], chốt cấu trúc chung ở [[Technical Design]], code, kiểm thử và review từng phần nhỏ trong cùng vòng làm việc. |
-| Phản hồi | Demo kết quả, học từ user/giảng viên khi có thể, rồi điều chỉnh backlog hoặc scope. |
-| Bàn giao | Ổn định demo và chuẩn bị các đầu ra trong [[Release Checklist]]. |
+| Định hướng | [[Project Intake]] |
+| Khám phá và yêu cầu | [[Discovery Report]] · [[Product Specification]] |
+| Thiết kế và xây dựng | [[UI-UX-Design|UI/UX Design]] · [[Technical Design]] · GitHub |
+| Chọn việc, theo dõi và kiểm tra | Jira · [[Team Workflow]] · [[Testing and QA]] |
+| Mốc và bàn giao | [[Project Plan]] · [[Release-and-Handover|Release & Handover]] |
 
-Kết quả thử nghiệm và phản hồi có thể làm thay đổi phạm vi. Ghi quyết định ở [[Decision Log]] và cập nhật việc ở Jira.
+Ngày thực hiện nằm ở [[Project Plan]]; quy trình một tuần nằm ở [[Team Workflow]].
