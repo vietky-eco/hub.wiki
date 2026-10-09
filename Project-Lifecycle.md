@@ -1,6 +1,3 @@
-# Project Lifecycle
-
-Trang này mô tả các hoạt động trong vòng đời đồ án; [[Team Workflow]] quy định cách làm việc hằng tuần. Nhóm lặp lại các hoạt động SDLC theo kết quả thực tế.
 
 ```mermaid
 flowchart LR
