@@ -10,10 +10,10 @@
 
 ## Đọc từ đâu
 
-1. [[Team Workflow]] — cách làm việc hằng tuần, review và điều kiện Done.
-2. [[Project Intake]] — mục tiêu, scope và rủi ro ban đầu.
-3. [[Project Lifecycle]] — vòng đời đồ án và các hoạt động SDLC.
-4. [[Templates]] — mẫu Jira issue, branch và commit.
+1. [[Team Workflow]] -- cách làm việc hằng tuần, review và điều kiện Done.
+2. [[Project Intake]] -- mục tiêu, scope và rủi ro ban đầu.
+3. [[Project Lifecycle]] -- vòng đời đồ án và các hoạt động SDLC.
+4. [[Templates]] -- mẫu Jira issue, branch và commit.
 
 Làm việc hằng tuần: mở [[Team Workflow]] và Jira. Các trang khác để tra cứu khi cần.
 
