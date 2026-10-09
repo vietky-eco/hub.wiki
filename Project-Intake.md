@@ -1,5 +1,3 @@
-# Project Intake
-
 ## Hồ sơ dự án
 
 | Mục | Nội dung |
