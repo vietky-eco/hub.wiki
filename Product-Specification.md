@@ -64,12 +64,3 @@ Trước khi triển khai, nhóm chốt cách xử lý ID không tìm thấy, qu
 Mỗi Jira issue triển khai ghi **ID yêu cầu liên quan**, kết quả mong muốn và Acceptance Criteria kiểm tra được. Issue dẫn tới Figma nếu có thiết kế; PR dẫn tới issue và ghi cách kiểm tra. Đặc tả giữ **hành vi và quy tắc chung**; Jira giữ phần việc cụ thể; GitHub giữ code và bằng chứng review. Cách làm chi tiết nằm ở [[Team Workflow]] và mẫu ở [[Templates]].
 
 Người đề xuất thay đổi cập nhật nội dung liên quan sau khi nhóm chốt hướng xử lý; đầu mối sản phẩm chịu trách nhiệm giữ phạm vi nhất quán. Quyết định thêm, giảm hoặc bỏ yêu cầu được ghi ở [[Decision Log]] và liên kết Jira issue liên quan khi đã có.
-
-
-## Nghiên cứu UX tham khảo — chờ nhóm review
-
-Báo cáo [[Website Research]] ngày 11/10/2026 phân tích Dòng Lịch Sử, HistoryMaps, Timeline History, Bảo tàng Lịch sử Quốc gia và Bảo vật quốc gia. Có ảnh desktop/mobile, tiêu chí C1–C9 và đề xuất phù hợp HTML/CSS/JavaScript thuần.
-
-Các hướng đưa ra review: giữ năm/bộ lọc khi quay lại Timeline; đặt quan hệ có nhãn gần tóm tắt; gắn hiện vật với sự kiện và nguồn; thu gọn điều hướng mobile. Map, tuyến khám phá, quiz và cách prototype F-04 được trình bày như phương án, chưa tự động trở thành yêu cầu đã chốt. Kết quả nghiên cứu đầy đủ nằm ở [[Discovery]] và bản Google Docs liên kết trong báo cáo.
-
-**Review nhóm:** chưa có bằng chứng. Nhóm ghi người review, ngày và các insight được chọn; quyết định làm đổi phạm vi được cập nhật tại đây và [[Decision Log]].

@@ -15,7 +15,7 @@ Trang này lưu **kết luận và bằng chứng nghiên cứu**. Task nghiên 
 - Xem các website/sản phẩm liên quan; ghi rõ phần tham khảo và cách nó phục vụ đồ án.
 - Ghi điểm hữu ích, điểm chưa phù hợp và ảnh hưởng tới [[UX Design]].
 
-**Kết luận / link tham khảo:** [[Website Research]] — nghiên cứu 5 website ngày 11/10/2026; có bộ tiêu chí C1–C9, ảnh desktop/mobile và 8 UX Insights. Trạng thái: chờ nhóm review. Hướng đáng thử: giữ ngữ cảnh Timeline → chi tiết → nội dung liên quan; nêu tên quan hệ; gắn ảnh hiện vật với bối cảnh; ưu tiên vùng đọc trên mobile. Map/quiz và prototype F-04 là đề xuất cần nhóm chốt, chưa đổi phạm vi sản phẩm.
+**Kết luận / link tham khảo:** chưa có.
 
 ## Dữ liệu và kỹ thuật
 
