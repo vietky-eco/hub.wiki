@@ -1,0 +1,48 @@
+{
+  "observedOn": "2026-10-11",
+  "method": "Chrome; desktop 1440x1000; mobile viewport 390x844; not physical device testing",
+  "captures": [
+    {
+      "file": "donglichsu-detail-desktop.png",
+      "url": "https://donglichsu.com/#section=timeline&era=dai-viet-doc-lap&q=B%E1%BA%A1ch+%C4%90%E1%BA%B1ng&year=981&item=bach-dang-1288",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "capturedAt": "2026-10-11T15:13:56.795Z"
+    },
+    {
+      "file": "donglichsu-detail-mobile.png",
+      "url": "https://donglichsu.com/#section=timeline&era=dai-viet-doc-lap&q=B%E1%BA%A1ch+%C4%90%E1%BA%B1ng&year=981&item=bach-dang-1288",
+      "width": 390,
+      "scrollWidth": 390,
+      "capturedAt": "2026-10-11T15:13:57.331Z"
+    },
+    {
+      "file": "donglichsu-map-desktop.png",
+      "url": "https://donglichsu.com/#section=places",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "capturedAt": "2026-10-11T15:14:00.908Z"
+    },
+    {
+      "file": "donglichsu-map-mobile.png",
+      "url": "https://donglichsu.com/#section=places",
+      "width": 390,
+      "scrollWidth": 390,
+      "capturedAt": "2026-10-11T15:14:00.542Z"
+    },
+    {
+      "file": "donglichsu-search-mobile.png",
+      "url": "https://donglichsu.com/#section=timeline&era=dai-viet-doc-lap&q=B%E1%BA%A1ch+%C4%90%E1%BA%B1ng&year=981",
+      "width": 390,
+      "scrollWidth": 390,
+      "capturedAt": "2026-10-11T15:13:58.505Z"
+    },
+    {
+      "file": "historymaps-year-1288.png",
+      "url": "https://history-maps.com/timeline?eventStartYear=1280",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "capturedAt": null
+    }
+  ]
+}

@@ -19,3 +19,8 @@
 | Giới thiệu/liên hệ | Chưa có | Nội dung cần trình bày |
 
 Quyết định làm đổi hành vi sản phẩm được cập nhật ở [[Product Specification]]; thay đổi lớn về hướng thiết kế ghi ở [[Decision Log]].
+
+
+## Căn cứ nghiên cứu website — chờ nhóm review
+
+[[Website Research]] cung cấp ảnh và nhận định về timeline, bản đồ, tìm kiếm, nội dung liên kết, media và quiz. Ưu tiên cân nhắc trên wireframe: tóm tắt trước bài dài; quan hệ có tên rõ; breadcrumb và quay lại có ngữ cảnh; điều hướng mobile không chiếm vùng đọc; ảnh hiện vật có xuất xứ. Thử bằng dữ liệu thật trong phạm vi 968–1400 trước khi chốt. Đây là đề xuất nghiên cứu, chưa phải thiết kế đã được nhóm phê duyệt.
