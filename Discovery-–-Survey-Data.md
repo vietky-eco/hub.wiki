@@ -125,12 +125,6 @@ Hành vi phổ biến nhất là:
 
 > **Xem thêm nguồn khác về cùng chủ đề — 15/41 (36.6%)**
 
-Direct Evidence cho `Related Content` hiện gồm:
-
-- **8/41 (19.5%)** trực tiếp tìm Person / Event / Place liên quan sau khi có thông tin đầu tiên;
-- **8/55 (14.5%)** muốn thấy Person / Event / Place liên quan đầu tiên ở câu hỏi preference.
-
-Hai con số này đến từ hai câu hỏi khác nhau và không được cộng hoặc gộp thành một tỷ lệ chung.
 
 Dữ liệu này hỗ trợ **F-03** trong [[Discovery Report]].
 
@@ -159,18 +153,6 @@ Trong đó Verification chủ động gồm:
 
 - so sánh thông tin từ nhiều nguồn;
 - xem tác giả, đơn vị đăng hoặc nguồn dẫn.
-
-### Giới hạn diễn giải
-
-Câu hỏi này phản ánh **hành vi tự kiểm chứng thông tin trên Internet**.
-
-Nó chưa trực tiếp chứng minh rằng người dùng:
-
-> muốn website hiển thị Source Transparency như một Feature.
-
-`Source Transparency` vì vậy vẫn là một hướng sản phẩm được suy ra từ Problem và Behavior, cần tiếp tục được kiểm chứng.
-
-Câu hỏi này cũng tách biệt với câu hỏi ở mục 6. Hai hành vi không được gộp thành cùng một biến.
 
 Dữ liệu này hỗ trợ **F-04** trong [[Discovery Report]].
 
