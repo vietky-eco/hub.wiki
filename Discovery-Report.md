@@ -21,9 +21,13 @@ Dữ liệu khảo sát và phân bố đầy đủ:
 
 > [[Discovery – Survey Data]]
 
-Research về nguồn dữ liệu, Data Model và UX:
+Research về nguồn dữ liệu, Data Model:
 
-> [[Discovery – Data & UX Research]]
+> [[Discovery – Data Research]]
+
+Research về UX:
+
+> [[Discovery – UX Research]]
 
 ---
 
