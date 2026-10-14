@@ -1,3 +1,14 @@
+# Discovery – Survey Data
+
+> **Status:** Draft for Team Review  
+> **Related:** [[Discovery Report]]  
+> **Purpose:** Lưu số liệu khảo sát và các ghi chú cần thiết để kiểm tra các Finding trong Discovery.
+
+Trang này là nơi lưu dữ liệu tổng hợp từ User Survey.  
+Các kết luận và khuyến nghị sản phẩm được trình bày tại [[Discovery Report]].
+
+---
+
 ## 1. Sample Overview
 
 Khảo sát thu được **55 responses**.
@@ -9,14 +20,16 @@ Khảo sát thu được **55 responses**.
 | Chưa lần nào | 8 | Chỉ trả lời câu về preference |
 | Không nhớ rõ | 6 | Chỉ trả lời câu về preference |
 
-Với `n = 55`, mỗi người tương đương khoảng 1.8 điểm phần trăm. Với `n = 41`, khoảng 2.4 điểm phần trăm.
+Với `n = 55`, mỗi người tương đương khoảng **1.8 điểm phần trăm**.  
+Với `n = 41`, mỗi người tương đương khoảng **2.4 điểm phần trăm**.
 
 ### Cách phát khảo sát
 
 - Form được phát qua mạng xã hội tới nhóm người dùng mục tiêu.
-- Form mở từ 10:24 ngày 12/10/2026 đến 11:45 ngày 13/10/2026 (khoảng một ngày).
-- **50/55 responses (90.9%)** được ghi nhận trong khoảng 100 phút (10:05–11:45, 13/10/2026), cho thấy phần lớn phản hồi đến sau một đợt chia sẻ, nhiều khả năng trong một mạng lưới hẹp.
+- Form mở từ **10:24 ngày 12/10/2026** đến **11:45 ngày 13/10/2026**, khoảng một ngày.
 - Không có random sampling, nên mẫu được xem là **non-probability, self-selected sample**.
+
+Kết quả vì vậy chỉ phản ánh nhóm người đã tham gia khảo sát và không nên được suy rộng thành đại diện cho toàn bộ người dùng tiềm năng.
 
 ---
 
@@ -31,9 +44,17 @@ Với `n = 55`, mỗi người tương đương khoảng 1.8 điểm phần tră
 | Đã nghỉ hưu | 1 | 1.8% |
 | **Tổng** | **55** | **100%** |
 
-Cơ cấu mẫu chủ yếu phản ánh kênh phát form, không phải bằng chứng về segment người dùng. Vì vậy chưa đủ cơ sở kết luận **Primary User = Sinh viên**.
+Cơ cấu mẫu chủ yếu phản ánh kênh phát form, không phải bằng chứng cho thấy sinh viên là segment quan trọng nhất của sản phẩm.
 
-Nhóm được nghiên cứu tốt nhất hiện tại là students và young self-directed learners có nhu cầu học tập hoặc tự tìm hiểu lịch sử – văn hóa Việt Nam.
+Vì vậy chưa đủ cơ sở để kết luận:
+
+> **Primary User = Sinh viên**
+
+Nhóm được nghiên cứu tốt nhất trong khảo sát hiện tại là:
+
+> **Students và young self-directed learners có nhu cầu học tập hoặc tự tìm hiểu lịch sử – văn hóa Việt Nam.**
+
+Target Segment này vẫn được xem là **provisional** và cần được chốt trong Product Definition.
 
 ---
 
@@ -49,15 +70,22 @@ Behavior Sample (`n = 41`):
 | Video | 22 | 53.7% |
 | AI như ChatGPT | 19 | 46.3% |
 
-Câu hỏi cho phép chọn nhiều đáp án nên tổng tỷ lệ vượt 100%. Hai con số 32/41 trùng nhau là kết quả của hai phép đếm khác nhau.
+Câu hỏi về loại nguồn cho phép chọn nhiều đáp án nên tổng tỷ lệ có thể vượt **100%**.
 
-Hỗ trợ Finding F-01 trong [[Discovery Report]].
+Hai con số `32/41` có ý nghĩa khác nhau:
+
+- `32/41` sử dụng từ hai loại nguồn trở lên;
+- `32/41` có sử dụng Google / Search.
+
+Đây là hai phép đếm riêng và không nên được xem là cùng một biến.
+
+Dữ liệu này hỗ trợ **F-01** trong [[Discovery Report]].
 
 ---
 
 ## 4. Pain Points
 
-Câu hỏi chọn một đáp án, `n = 41`:
+Câu hỏi chọn một đáp án, Behavior Sample (`n = 41`):
 
 | Pain Point | Số người | Tỷ lệ |
 | --- | ---: | ---: |
@@ -69,11 +97,23 @@ Câu hỏi chọn một đáp án, `n = 41`:
 | Không tìm được thông tin cần thiết | 3 | 7.3% |
 | **Tổng** | **41** | **100%** |
 
+Pain Point phổ biến nhất là:
+
+> **Thông tin nằm ở nhiều nơi và khó tổng hợp — 11/41 (26.8%)**
+
+Tuy nhiên không có Pain Point nào chiếm đa số tuyệt đối.
+
+Dữ liệu này được sử dụng để hỗ trợ các User Problem trong [[Discovery Report]], không được hiểu là mỗi người chỉ gặp duy nhất một vấn đề trong toàn bộ quá trình tìm hiểu.
+
 ---
 
 ## 5. First Content Preference
 
-Câu hỏi: người dùng muốn thấy nội dung nào đầu tiên? (`n = 55`)
+Câu hỏi:
+
+> Người dùng muốn thấy nội dung nào đầu tiên?
+
+Toàn bộ respondents (`n = 55`):
 
 | Lựa chọn | Số người | Tỷ lệ |
 | --- | ---: | ---: |
@@ -85,9 +125,14 @@ Câu hỏi: người dùng muốn thấy nội dung nào đầu tiên? (`n = 55`
 | Map / Location | 4 | 7.3% |
 | **Tổng** | **55** | **100%** |
 
-- Summary là lựa chọn lớn nhất nhưng chỉ đạt 34.5%, nên đây là **relative plurality**, không phải preference của đa số.
-- "Context và Timeline" là **một lựa chọn gộp**, không tách được nhu cầu Context khỏi nhu cầu Timeline.
-- Preference trực tiếp cho Source chỉ 5/55 (9.1%), thấp hơn Hình ảnh minh họa.
+### Ghi chú
+
+- Summary là lựa chọn nhiều nhất với **19/55 (34.5%)**, nhưng không phải lựa chọn của đa số respondents.
+- `Context và Timeline` là **một lựa chọn gộp**, nên dữ liệu hiện tại không thể tách riêng nhu cầu về Context khỏi nhu cầu về Timeline.
+- Preference trực tiếp cho Source chỉ đạt **5/55 (9.1%)**, thấp hơn Hình ảnh minh họa.
+- Preference không đồng nghĩa với việc một Feature đã được validated.
+
+Dữ liệu này hỗ trợ **F-02** trong [[Discovery Report]].
 
 ---
 
@@ -104,13 +149,24 @@ Behavior Sample (`n = 41`):
 | Không nhớ | 2 | 4.9% |
 | **Tổng** | **41** | **100%** |
 
-Direct evidence cho Related Content: **8/41 (19.5%)** về hành vi, và **8/55 (14.5%)** về preference ở mục 5.
+Hành vi phổ biến nhất là:
+
+> **Xem thêm nguồn khác về cùng chủ đề — 15/41 (36.6%)**
+
+Direct Evidence cho `Related Content` hiện gồm:
+
+- **8/41 (19.5%)** trực tiếp tìm Person / Event / Place liên quan sau khi có thông tin đầu tiên;
+- **8/55 (14.5%)** muốn thấy Person / Event / Place liên quan đầu tiên ở câu hỏi preference.
+
+Hai con số này đến từ hai câu hỏi khác nhau và không được cộng hoặc gộp thành một tỷ lệ chung.
+
+Dữ liệu này hỗ trợ **F-03** trong [[Discovery Report]].
 
 ---
 
 ## 7. Verification Behavior
 
-Câu hỏi riêng về cách đánh giá độ tin cậy, `n = 41`:
+Câu hỏi riêng về cách người dùng đánh giá độ tin cậy của thông tin, Behavior Sample (`n = 41`):
 
 | Hành vi | Số người | Tỷ lệ |
 | --- | ---: | ---: |
@@ -121,10 +177,30 @@ Câu hỏi riêng về cách đánh giá độ tin cậy, `n = 41`:
 | Không nhớ | 3 | 7.3% |
 | **Tổng** | **41** | **100%** |
 
-- Verification chủ động (so sánh + xem tác giả/nguồn dẫn): **23/41 (56.1%)**.
-- Không kiểm tra hoặc chỉ tin nguồn quen: **15/41 (36.6%)**.
-- Câu hỏi này tách biệt với câu ở mục 6; hai hành vi không được gộp thành một biến.
-- Đây là hành vi tự kiểm chứng trên Internet, chưa chứng minh người dùng muốn thấy nguồn hiển thị trên website.
+Có thể nhóm kết quả như sau:
+
+- Verification chủ động: **23/41 (56.1%)**;
+- không kiểm tra hoặc chỉ tin vào nguồn quen: **15/41 (36.6%)**;
+- không nhớ: **3/41 (7.3%)**.
+
+Trong đó Verification chủ động gồm:
+
+- so sánh thông tin từ nhiều nguồn;
+- xem tác giả, đơn vị đăng hoặc nguồn dẫn.
+
+### Giới hạn diễn giải
+
+Câu hỏi này phản ánh **hành vi tự kiểm chứng thông tin trên Internet**.
+
+Nó chưa trực tiếp chứng minh rằng người dùng:
+
+> muốn website hiển thị Source Transparency như một Feature.
+
+`Source Transparency` vì vậy vẫn là một hướng sản phẩm được suy ra từ Problem và Behavior, cần tiếp tục được kiểm chứng.
+
+Câu hỏi này cũng tách biệt với câu hỏi ở mục 6. Hai hành vi không được gộp thành cùng một biến.
+
+Dữ liệu này hỗ trợ **F-04** trong [[Discovery Report]].
 
 ---
 
@@ -141,14 +217,55 @@ Behavior Sample (`n = 41`):
 | Không nhớ | 3 | 7.3% |
 | **Tổng** | **41** | **100%** |
 
-Nhóm "còn thiếu + rất ít + không tìm được": **28/41 (68.3%)**.
+Nhóm:
+
+- tìm được nhưng còn thiếu;
+- chỉ tìm được rất ít;
+- không tìm được;
+
+chiếm:
+
+> **28/41 (68.3%)**
+
+Điều này cho thấy phần lớn Behavior Sample không kết thúc quá trình tìm kiếm với cảm nhận rằng họ đã có đầy đủ thông tin cần thiết.
+
+Tuy nhiên dữ liệu không chứng minh rằng Internet thiếu thông tin. Một cách diễn giải phù hợp hơn là người dùng có thể gặp khó khăn trong quá trình tìm, tổng hợp hoặc xây dựng một cái nhìn đầy đủ về chủ đề.
+
+Dữ liệu này hỗ trợ **F-05** trong [[Discovery Report]].
 
 ---
 
 ## 9. Additional Evidence
 
-### Tourist
+### 9.1 Tourist
 
-- **5/41 (12.2%)** chọn mục đích "chuẩn bị tham quan, du lịch".
-- Dữ liệu có 2 trường hợp không nhất quán giữa mô tả chủ đề và mục đích đã chọn: một trường hợp chọn du lịch dù chủ đề là bài thuyết trình trên lớp, một trường hợp nhắc chuyến tham quan nhưng chọn "vì bản thân quan tâm". Con số thực tế nằm trong khoảng **4–6/41**.
-- Evidence cho Tourist segment vẫn yếu.
+Trong Behavior Sample:
+
+> **5/41 (12.2%)**
+
+chọn mục đích:
+
+> "chuẩn bị tham quan, du lịch"
+
+Khi kiểm tra thủ công câu trả lời mở, có hai trường hợp không hoàn toàn nhất quán giữa nội dung được mô tả và mục đích đã chọn:
+
+- một trường hợp chọn du lịch dù nội dung mô tả liên quan đến bài thuyết trình trên lớp;
+- một trường hợp nhắc đến chuyến tham quan nhưng lại chọn mục đích "vì bản thân quan tâm".
+
+Nếu diễn giải rộng hơn từ câu trả lời mở, số trường hợp có liên quan đến du lịch có thể nằm trong khoảng:
+
+> **4–6/41**
+
+Khoảng `4–6/41` là **sensitivity check từ việc đọc thủ công câu trả lời**, không phải số liệu trực tiếp được form trả về.
+
+Do đó Evidence hiện tại cho Tourist segment vẫn yếu và chưa đủ để xem Tourist là Primary User.
+
+### 9.2 International Responses
+
+Khảo sát có:
+
+> **4 English responses**
+
+Số lượng này quá nhỏ để đưa ra kết luận đáng tin cậy về International User Segment.
+
+International User vì vậy chưa được xem là một segment đã được Discovery kiểm chứng.
