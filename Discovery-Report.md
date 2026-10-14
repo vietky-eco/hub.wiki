@@ -17,17 +17,11 @@ Ba hướng có bằng chứng tốt nhất để tiếp tục sang Product Defi
 
 `Knowledge Graph`, `Interactive Map`, `Quiz`, `Gamification` và các hình thức Exploration phức tạp hơn hiện chưa có đủ bằng chứng để ưu tiên.
 
-Dữ liệu khảo sát và phân bố đầy đủ:
+Tài liệu hỗ trợ:
 
-> [[Discovery – Survey Data]]
-
-Research về nguồn dữ liệu, Data Model:
-
-> [[Discovery – Data Research]]
-
-Research về UX:
-
-> [[Discovery – UX Research]]
+- Dữ liệu khảo sát: [[Discovery – Survey Data]]
+- Nguồn dữ liệu và Data Model: [[Discovery – Data Research]]
+- Competitive Research và UX pattern: [[Discovery – UX Research]]
 
 ---
 
@@ -41,7 +35,9 @@ Research về UX:
 | F-04 | Kiểm tra độ tin cậy là một phần thực tế của hành vi tìm hiểu | 23/41 có hành vi Verification; 7/41 gặp vấn đề về nguồn đáng tin | `Source Transparency` có bằng chứng tốt để tiếp tục |
 | F-05 | Phần lớn người dùng chưa kết thúc quá trình tìm kiếm với thông tin đầy đủ | 28/41 tìm được thiếu một phần, rất ít hoặc không tìm được | Vấn đề nằm ở khả năng tổng hợp và tạo một cái nhìn có cấu trúc, không chỉ ở việc tìm Search Result |
 
-> Phân bố đầy đủ, mẫu số và thông tin về respondents: [[Discovery – Survey Data]]
+Dữ liệu chi tiết:
+
+> [[Discovery – Survey Data]]
 
 ---
 
@@ -83,6 +79,10 @@ Một câu hỏi quan trọng cần Product Definition trả lời là:
 
 > Website tạo giá trị gì để người dùng chọn nó thay vì hoặc bổ sung cho Search và AI?
 
+Chi tiết dữ liệu mẫu:
+
+> [[Discovery – Survey Data]]
+
 ---
 
 ## 5. Discovery Recommendation
@@ -100,19 +100,27 @@ Một câu hỏi quan trọng cần Product Definition trả lời là:
 | Interactive Map | Deferred | Không ưu tiên Core |
 | Quiz / Gamification / Scrollytelling | Deferred | Không ưu tiên Core |
 
-Các thành phần như:
+Cơ sở UX cho các hướng trên:
+
+> [[Discovery – UX Research]]
+
+### Technical Enablers
+
+Các thành phần sau được xem là **Technical Enablers**, không phải Product Opportunity:
 
 - Structured Dataset;
 - Shared Data Layer;
-- Dynamic Detail Page;
-
-được xem là **Technical Enablers**, không phải Product Opportunity.
+- Dynamic Detail Page.
 
 Chúng cần được kiểm chứng bằng Vertical Slice trước khi chốt kiến trúc.
 
-Chi tiết:
+Chi tiết về nguồn, Data Model và Dataset Feasibility:
 
-> [[Discovery – Data & UX Research]]
+> [[Discovery – Data Research]]
+
+Chi tiết kế hoạch kiểm chứng:
+
+> [[Validation Plan]]
 
 ---
 
@@ -128,8 +136,14 @@ Chi tiết:
 | Chưa có Prototype / Usability Test | Chưa thể xác nhận các Solution như Timeline hoặc Related Content |
 | Competitive pattern chỉ là Design Precedent | Không được xem là User Validation |
 | Scope 968–1400 chưa được User Research validate | Đây vẫn là planning baseline |
-| Chưa kiểm chứng Full Dataset | Data feasibility vẫn còn mở |
-| Chưa có Vertical Slice | Technical feasibility chưa được xác nhận |
+| Chưa kiểm chứng Full Dataset | Data Feasibility vẫn còn mở |
+| Chưa có Vertical Slice | Technical Feasibility chưa được xác nhận |
+
+Chi tiết liên quan:
+
+- Sampling và User Evidence: [[Discovery – Survey Data]]
+- Data Feasibility: [[Discovery – Data Research]]
+- Competitive / UX Evidence: [[Discovery – UX Research]]
 
 ---
 
@@ -145,6 +159,20 @@ Product Definition cần chốt:
 6. Source / Content Policy.
 7. Technical Enablers sau Vertical Slice.
 8. Implementation Scope phù hợp với team 3 người.
+
+### Supporting Documents
+
+User Evidence:
+
+> [[Discovery – Survey Data]]
+
+Data Feasibility:
+
+> [[Discovery – Data Research]]
+
+UX / Competitive Evidence:
+
+> [[Discovery – UX Research]]
 
 Các vấn đề đang mở:
 
