@@ -18,7 +18,7 @@ Với `n = 41`, mỗi người tương đương khoảng **2.4 điểm phần tr
 - Form mở từ **10:24 ngày 12/10/2026** đến **11:45 ngày 13/10/2026**, khoảng một ngày.
 - Không có random sampling, nên mẫu được xem là **non-probability, self-selected sample**.
 
-Kết quả vì vậy chỉ phản ánh nhóm người đã tham gia khảo sát và không nên được suy rộng thành đại diện cho toàn bộ người dùng tiềm năng.
+> Kết quả vì vậy chỉ phản ánh nhóm người đã tham gia khảo sát và không nên được suy rộng thành đại diện cho toàn bộ người dùng tiềm năng.
 
 ---
 
