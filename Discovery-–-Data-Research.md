@@ -1,19 +1,4 @@
-## 1. Research Scope
-
-Data Research tập trung vào các câu hỏi:
-
-- Những nguồn nào có thể dùng cho nội dung trong phạm vi 968–1400?
-- Mỗi nguồn phù hợp với loại thông tin nào?
-- Khả năng truy cập, cập nhật và quyền sử dụng có hạn chế gì?
-- Những loại dữ liệu nào cần được biểu diễn trong Dataset?
-- Các trường dữ liệu ban đầu cần đủ để hỗ trợ Timeline, Detail Page và Relationship như thế nào?
-- Có đủ cơ sở để bắt đầu Sample Dataset hay chưa?
-
-Discovery không nhằm xác nhận Full Dataset ở giai đoạn này.
-
----
-
-## 2. Candidate Sources
+## 1. Candidate Sources
 
 Năm nguồn được rà soát:
 
@@ -34,7 +19,7 @@ Năm nguồn được rà soát:
 
 ---
 
-## 3. Source Evaluation
+## 2. Source Evaluation
 
 | Nguồn | Độ tin cậy / phạm vi | Truy cập / cập nhật | Quyền sử dụng / lưu ý |
 | --- | --- | --- | --- |
@@ -52,7 +37,7 @@ Các nguồn cần được sử dụng theo đúng vai trò và kiểm tra ché
 
 ---
 
-## 4. Source Priority
+## 3. Source Priority
 
 | Hạng | Nguồn | Vai trò đề xuất |
 | ---: | --- | --- |
@@ -66,7 +51,7 @@ Thứ tự trên là **ưu tiên triển khai trong Dataset**, không phải x�
 
 ---
 
-## 5. Candidate Data Types
+## 4. Candidate Data Types
 
 D202 đề xuất năm loại dữ liệu chính:
 
@@ -82,232 +67,3 @@ D202 đề xuất năm loại dữ liệu chính:
 
 ---
 
-## 6. Proposed Core Attributes
-
-### 6.1 Thời kỳ
-
-```text
-id
-tên ưu tiên
-tên khác
-periodKind
-mô tả ngắn
-startYear
-endYear
-độ chính xác niên đại
-thứ tự hiển thị
-sourceIds
-```
-
-`periodKind` có thể phân biệt:
-
-- quốc hiệu / chính thể;
-- triều đại;
-- giai đoạn biên tập.
-
----
-
-### 6.2 Sự kiện
-
-```text
-id
-tên
-mô tả biên tập
-dateText
-calendar
-datePrecision
-sortYear
-loại sự kiện
-periodIds
-personIds
-placeIds
-relatedIds
-sourceIds
-```
-
-`dateText` giữ cách ghi của nguồn.
-
-`datePrecision` có thể thể hiện:
-
-```text
-day
-month
-year
-approximate
-range
-```
-
-`sortYear` chỉ dùng khi có đủ căn cứ để xếp Timeline.
-
----
-
-### 6.3 Nhân vật
-
-```text
-id
-tên chuẩn
-tên húy / tên hiệu / bí danh
-năm sinh / mất
-độ chính xác niên đại
-vai trò theo giai đoạn
-eventIds
-placeIds
-relatedIds
-sourceIds
-```
-
-Vai trò của nhân vật có thể thay đổi theo giai đoạn nên không nên mặc định một nhãn duy nhất cho toàn bộ cuộc đời.
-
----
-
-### 6.4 Địa danh
-
-```text
-id
-tên ưu tiên
-tên lịch sử / biến thể
-loại địa điểm
-địa danh hiện hành
-địa danh lịch sử và khoảng hiệu lực
-eventIds
-cultureIds
-relatedIds
-sourceIds
-```
-
-Trong increment đầu:
-
-> **Chưa cần tọa độ hoặc bản đồ.**
-
-Việc thêm dữ liệu không gian chỉ nên thực hiện khi Map được xác nhận có giá trị đủ lớn.
-
----
-
-### 6.5 Văn hóa
-
-```text
-id
-tên
-biến thể / tên cộng đồng nếu có nguồn
-loại hình
-mô tả
-cộng đồng liên quan
-địa điểm liên quan
-mốc thời gian
-relatedIds
-sourceIds
-thông tin trạng thái ghi danh nếu có
-```
-
-Nếu nguồn chỉ mô tả thực hành hiện nay, dữ liệu phải ghi rõ điều đó và không tự suy ngược về giai đoạn lịch sử của dự án.
-
----
-
-## 7. Relationship Direction
-
-Các Relationship ban đầu có thể được biểu diễn bằng ID:
-
-```text
-periodIds
-eventIds
-personIds
-placeIds
-cultureIds
-relatedIds
-sourceIds
-```
-
-Cách này cho phép một bản ghi liên kết với nội dung liên quan mà không phải lặp lại toàn bộ dữ liệu.
-
-Ví dụ:
-
-```text
-Event
- ├── Period
- ├── Person
- ├── Place
- ├── Related Event
- └── Source
-```
-
-### Giới hạn diễn giải
-
-Việc Relationship có thể được lưu trong Dataset chỉ chứng minh rằng:
-
-> **mối quan hệ có thể được biểu diễn bằng dữ liệu.**
-
-
----
-
-## 8. Data Integrity Rules
-
-Từ các rủi ro đã ghi nhận, Dataset cần tuân thủ các nguyên tắc sau:
-
-### Giữ nguyên dữ liệu gốc và chuẩn hóa riêng
-
-Nếu nguồn sử dụng:
-
-- tên lịch sử;
-- địa giới cũ;
-- cách ghi niên đại khác nhau;
-
-thì giữ cách ghi của nguồn và thêm trường chuẩn hóa riêng khi cần.
-
-### Ghi độ chính xác của niên đại
-
-Không ép ngày hoặc năm chính xác khi nguồn chỉ cung cấp:
-
-- khoảng thời gian;
-- niên đại ước lượng;
-- năm không chắc chắn.
-
-### Không tự điền trường chưa xác minh
-
-Nếu một field chưa có bằng chứng:
-
-> đánh dấu chưa xác minh thay vì tự suy luận.
-
-### Mỗi bản ghi phải truy lại được nguồn
-
-Tối thiểu cần lưu:
-
-- ID ổn định;
-- tên bài hoặc tên cơ quan;
-- tác giả nếu có;
-- URL;
-- ngày truy cập;
-- vị trí dẫn chứng khi có thể.
-
----
-
-## 9. Dataset Feasibility
-
-Research hiện tại đủ để kết luận:
-
-> **Có đủ nhóm nguồn để bắt đầu Sample Dataset.**
-
-Nhưng chưa đủ để kết luận:
-
-> **Full Dataset Feasibility đã được xác nhận.**
-
-Sample Dataset cần được dùng để đo:
-
-| Yếu tố | Cần kiểm tra |
-| --- | --- |
-| Research Effort | Thời gian tìm và kiểm tra dữ liệu cho mỗi bản ghi |
-| Normalization Effort | Công sức chuẩn hóa tên, niên đại và địa danh |
-| Missing Fields | Field nào thường xuyên không có dữ liệu |
-| Source Completeness | Mỗi Entity có đủ nguồn hỗ trợ hay không |
-| Relationship Coverage | Có đủ dữ liệu để tạo các liên kết cần thiết hay không |
-| Citation Effort | Công sức duy trì dấu vết nguồn |
-| Media Availability | Có asset phù hợp và đủ quyền sử dụng hay không |
-
-Kết quả sẽ được dùng để xác định:
-
-> **Minimum Viable Dataset**
-
-và:
-
-> **Content Budget**
-
-trong Product Definition.
