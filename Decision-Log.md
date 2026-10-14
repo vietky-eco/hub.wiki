@@ -32,10 +32,10 @@
 | ID | Quyết định |
 | --- | --- |
 | D-16 | Fragmentation là User Problem chính hiện tại. |
-| D-17 | Primary User chưa được chốt. |
+| D-17 | Primary User được chốt là **giới trẻ có nhu cầu tìm hiểu lịch sử – văn hóa theo kiểu vãng lai**, chủ yếu truy cập khi cần học, kiểm tra hoặc tò mò về một chủ đề. |
 | D-18 | Tiếp tục với Summary, Context và Source Transparency trong Product Definition. |
-| D-19 | Timeline và Related Content cần Prototype / Usability Test trước khi trở thành Core Feature. |
-| D-20 | Knowledge Graph và Interactive Map không ưu tiên Core ở thời điểm hiện tại. |
+| D-19 | Chốt Timeline và Related Content là Core Feature của sản phẩm. |
+| D-20 | Knowledge Graph và Interactive Map được giữ ở mức **đề xuất hướng tiếp cận và trực quan hóa thông tin**. |
 | D-21 | Giữ phạm vi 968–1400 làm Planning Baseline, chưa xem là User-validated Scope. |
 | D-22 | Có đủ nguồn để bắt đầu Sample Dataset nhưng chưa xác nhận Full Dataset Feasibility. |
 
