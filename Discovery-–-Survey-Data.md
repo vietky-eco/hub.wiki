@@ -1,14 +1,3 @@
-# Discovery – Survey Data
-
-> **Status:** Draft for Team Review  
-> **Related:** [[Discovery Report]]  
-> **Purpose:** Lưu số liệu khảo sát và các ghi chú cần thiết để kiểm tra các Finding trong Discovery.
-
-Trang này là nơi lưu dữ liệu tổng hợp từ User Survey.  
-Các kết luận và khuyến nghị sản phẩm được trình bày tại [[Discovery Report]].
-
----
-
 ## 1. Sample Overview
 
 Khảo sát thu được **55 responses**.
