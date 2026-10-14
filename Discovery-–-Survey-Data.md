@@ -9,9 +9,6 @@ Khảo sát thu được **55 responses**.
 | Chưa lần nào | 8 | Chỉ trả lời câu về preference |
 | Không nhớ rõ | 6 | Chỉ trả lời câu về preference |
 
-Với `n = 55`, mỗi người tương đương khoảng **1.8 điểm phần trăm**.  
-Với `n = 41`, mỗi người tương đương khoảng **2.4 điểm phần trăm**.
-
 ### Cách phát khảo sát
 
 - Form được phát qua mạng xã hội tới nhóm người dùng mục tiêu.
@@ -33,17 +30,10 @@ Với `n = 41`, mỗi người tương đương khoảng **2.4 điểm phần tr
 | Đã nghỉ hưu | 1 | 1.8% |
 | **Tổng** | **55** | **100%** |
 
-Cơ cấu mẫu chủ yếu phản ánh kênh phát form, không phải bằng chứng cho thấy sinh viên là segment quan trọng nhất của sản phẩm.
-
-Vì vậy chưa đủ cơ sở để kết luận:
-
-> **Primary User = Sinh viên**
-
 Nhóm được nghiên cứu tốt nhất trong khảo sát hiện tại là:
 
 > **Students và young self-directed learners có nhu cầu học tập hoặc tự tìm hiểu lịch sử – văn hóa Việt Nam.**
 
-Target Segment này vẫn được xem là **provisional** và cần được chốt trong Product Definition.
 
 ---
 
@@ -59,13 +49,6 @@ Behavior Sample (`n = 41`):
 | Video | 22 | 53.7% |
 | AI như ChatGPT | 19 | 46.3% |
 
-Câu hỏi về loại nguồn cho phép chọn nhiều đáp án nên tổng tỷ lệ có thể vượt **100%**.
-
-Hai con số `32/41` có ý nghĩa khác nhau:
-
-- `32/41` sử dụng từ hai loại nguồn trở lên;
-- `32/41` có sử dụng Google / Search.
-
 Đây là hai phép đếm riêng và không nên được xem là cùng một biến.
 
 Dữ liệu này hỗ trợ **F-01** trong [[Discovery Report]].
@@ -74,7 +57,7 @@ Dữ liệu này hỗ trợ **F-01** trong [[Discovery Report]].
 
 ## 4. Pain Points
 
-Câu hỏi chọn một đáp án, Behavior Sample (`n = 41`):
+Behavior Sample (`n = 41`):
 
 | Pain Point | Số người | Tỷ lệ |
 | --- | ---: | ---: |
