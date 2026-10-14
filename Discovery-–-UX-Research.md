@@ -178,32 +178,7 @@ User Evidence chi tiết:
 
 ---
 
-## 6. What Should Be Tested Next
-
-Các hướng đáng đưa sang Prototype / Product Definition:
-
-1. **Summary**
-2. **Context**
-3. **Source Transparency**
-4. **Related Content**
-5. **Timeline**
-
-Các hướng chỉ triển khai khi có thêm Evidence hoặc đủ nguồn lực:
-
-- Search / Filter;
-- Map;
-- Scrollytelling;
-- Quiz;
-- 3D;
-- Knowledge Graph.
-
-Chi tiết kế hoạch:
-
-> [[Validation Plan]]
-
----
-
-## 7. Conclusion
+## 6. Conclusion
 
 Competitive Research cho thấy website lịch sử hiệu quả không chỉ hiển thị bài viết riêng lẻ mà thường kết nối:
 
