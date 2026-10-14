@@ -1,16 +1,3 @@
-````markdown
-# Discovery – Data & UX Research
-
-> **Status:** Draft for Team Review  
-> **Related:** [[Discovery Report]]  
-> **Purpose:** Tổng hợp kết quả nghiên cứu về nguồn dữ liệu, cấu trúc dữ liệu, sản phẩm tham khảo và các UX pattern phục vụ Discovery.
-
-Trang này lưu các kết quả nghiên cứu hỗ trợ cho việc đánh giá **Data Feasibility** và các hướng UX ban đầu.
-
-Các quyết định về phạm vi sản phẩm được trình bày tại [[Discovery Report]].
-
----
-
 ## 1. Research Scope
 
 Data & UX Research tập trung vào hai nhóm câu hỏi:
