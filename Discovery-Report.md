@@ -118,48 +118,8 @@ Chi tiết về nguồn, Data Model và Dataset Feasibility:
 
 > [[Discovery – Data Research]]
 
-Chi tiết kế hoạch kiểm chứng:
 
-> [[Validation Plan]]
-
----
-
-## 6. Research Limitations
-
-| Limitation | Ảnh hưởng |
-| --- | --- |
-| Non-probability, self-selected sample | Không thể xem kết quả là đại diện cho toàn bộ người dùng |
-| Sample nghiêng mạnh về sinh viên | Khó suy rộng sang các nhóm khác |
-| Tourist và international responses ít | Chưa đủ cơ sở xác định đây là Target Segment quan trọng |
-| Qualitative responses hạn chế | Chưa giải thích sâu được nguyên nhân phía sau một số hành vi |
-| Recall bias | Hành vi dựa trên trải nghiệm người tham gia tự nhớ lại |
-| Chưa có Prototype / Usability Test | Chưa thể xác nhận các Solution như Timeline hoặc Related Content |
-| Competitive pattern chỉ là Design Precedent | Không được xem là User Validation |
-| Scope 968–1400 chưa được User Research validate | Đây vẫn là planning baseline |
-| Chưa kiểm chứng Full Dataset | Data Feasibility vẫn còn mở |
-| Chưa có Vertical Slice | Technical Feasibility chưa được xác nhận |
-
-Chi tiết liên quan:
-
-- Sampling và User Evidence: [[Discovery – Survey Data]]
-- Data Feasibility: [[Discovery – Data Research]]
-- Competitive / UX Evidence: [[Discovery – UX Research]]
-
----
-
-## 7. Handoff to Product Definition
-
-Product Definition cần chốt:
-
-1. Primary User và Value Proposition.
-2. MVP Problem Scope.
-3. Candidate Core và Out of Scope.
-4. Validation Criteria cho Summary, Context, Related Content và Timeline.
-5. Minimum Viable Dataset và Content Budget.
-6. Source / Content Policy.
-7. Technical Enablers sau Vertical Slice.
-8. Implementation Scope phù hợp với team 3 người.
-
+--- 
 ### Supporting Documents
 
 User Evidence:
@@ -173,33 +133,3 @@ Data Feasibility:
 UX / Competitive Evidence:
 
 > [[Discovery – UX Research]]
-
-Các vấn đề đang mở:
-
-> [[Open Questions]]
-
-Các giả định:
-
-> [[Assumption Register]]
-
-Các quyết định:
-
-> [[Decision Log]]
-
-Các rủi ro:
-
-> [[Risk Register]]
-
-Kế hoạch kiểm chứng:
-
-> [[Validation Plan]]
-
----
-
-## Status
-
-> **Ready for Team Review**
-
-Sau khi team thống nhất các kết luận Discovery và cập nhật các trang liên quan:
-
-> **Discovery Complete → Proceed to Product Definition**
