@@ -11,13 +11,11 @@ flowchart TD
 ```
 
 ## Các hoạt động và đầu ra
-
-| Hoạt động | Nhóm cần làm rõ hoặc thực hiện | Đầu ra và nơi lưu |
+| Hoạt động | Cần thực hiện | Đầu ra |
 |---|---|---|
-| **Khởi tạo** | Xác nhận yêu cầu học phần, mục tiêu đồ án, giới hạn công nghệ, mốc đã biết và những điểm chưa xác định. | [[Project Intake]] giữ bối cảnh; [[Project Plan]] giữ mốc và lịch; câu hỏi cần xử lý thành Jira issue. |
-| **Khám phá** | Kiểm tra giả thuyết về người dùng, luồng khám phá, nguồn lịch sử và tính khả thi kỹ thuật bằng mẫu nhỏ hoặc phản hồi thật. | [[Discovery Report]] ghi kết quả kèm bằng chứng. Vấn đề chưa được kiểm chứng vẫn là giả thuyết. |
-| **Xác định sản phẩm** | Chọn luồng cần làm trước, mô tả hành vi và phạm vi; chia thành issue có kết quả và Acceptance Criteria kiểm tra được. | [[Product Specification]] giữ yêu cầu chung; Jira giữ backlog, ưu tiên và issue. Thay đổi phạm vi quan trọng ghi ở [[Decision Log]]. |
-| **Thiết kế và phát triển** | Thiết kế tương tác và dữ liệu đủ cho phần đang làm; triển khai bằng công nghệ được phép, review thay đổi qua PR. | Figma và [[UI UX Design]] giữ thiết kế; [[Technical Design]] giữ quyết định kỹ thuật chung; GitHub giữ code và PR. |
-| **Kiểm tra và phản hồi** | Đối chiếu Acceptance Criteria, thử luồng liên quan, kiểm tra dữ kiện/nguồn, demo phần đã chạy được và thu phản hồi. | Kết quả từng issue nằm ở Jira/PR; tình huống chung ở [[Testing and QA]]. Phản hồi mới thành issue hoặc cập nhật đặc tả khi nhóm nhận thay đổi. |
-| **Phát hành và bàn giao** | Ổn định bản demo, kiểm tra phạm vi nộp, chuẩn bị báo cáo/slide/video, xác nhận link và quyền truy cập. | [[Release and Handover]] giữ checklist và link bản cuối; GitHub giữ phiên bản code được nộp. |
-
+| **Khởi tạo** | Xác định yêu cầu học phần, mục tiêu, giới hạn công nghệ và các vấn đề chưa rõ. | [[Project Intake]], [[Project Plan]], Jira issue. |
+| **Khám phá** | Kiểm chứng nhu cầu người dùng, luồng sử dụng, nguồn dữ liệu và tính khả thi kỹ thuật. | [[Discovery Report]]. |
+| **Xác định sản phẩm** | Chốt phạm vi, chức năng ưu tiên, Acceptance Criteria và backlog. | [[Product Specification]], Jira, [[Decision Log]]. |
+| **Thiết kế & phát triển** | Thiết kế UI/UX, cấu trúc dữ liệu và triển khai chức năng; review qua PR. | Figma, [[UI UX Design]], [[Technical Design]], GitHub. |
+| **Kiểm tra & phản hồi** | Kiểm thử theo Acceptance Criteria, kiểm tra dữ liệu, demo và ghi nhận phản hồi. | Jira/PR, [[Testing and QA]]. |
+| **Phát hành & bàn giao** | Hoàn thiện demo, kiểm tra phạm vi nộp và chuẩn bị tài liệu cuối. | [[Release and Handover]], phiên bản code cuối trên GitHub. |
