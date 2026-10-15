@@ -85,18 +85,18 @@ Chi tiết dữ liệu mẫu:
 
 ## 5. Discovery Recommendation
 
-| Hướng | Trạng thái | Hành động tiếp theo |
-| --- | --- | --- |
-| Summary | Core Direction | Carry forward |
-| Context | Core Direction | Carry forward |
-| Source Transparency | Core Direction | Carry forward |
-| Timeline | Core Feature | Define trong Product Specification |
-| Related Content | Core Feature | Define trong Product Specification |
-| Search | Conditional | Xác định theo nhu cầu và Dataset |
-| Filter | Conditional | Phụ thuộc quy mô Dataset |
-| Knowledge Graph | Exploration Direction | Không thuộc Core hiện tại |
-| Interactive Map | Exploration Direction | Không thuộc Core hiện tại |
-| Quiz / Gamification / Scrollytelling | Deferred | Chưa ưu tiên |
+| Hướng | Trạng thái | 
+| --- | --- | 
+| Summary | Core Direction | 
+| Context | Core Direction | 
+| Source Transparency | Core Direction | 
+| Timeline | Core Feature | 
+| Related Content | Core Feature | D
+| Search | Conditional | 
+| Filter | Conditional | 
+| Knowledge Graph | Exploration Direction | 
+| Interactive Map | Exploration Direction | 
+| Quiz / Gamification / Scrollytelling | Deferred | 
 
 Cơ sở UX:
 
