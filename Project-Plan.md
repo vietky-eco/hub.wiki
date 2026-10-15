@@ -1,6 +1,3 @@
-```md
-# Project Plan
-
 | Mốc | Thông tin hiện có |
 | --- | --- |
 | Current Phase | **Product Definition** |
@@ -103,4 +100,3 @@ Rủi ro ảnh hưởng kế hoạch:
 Quy trình phát triển và phối hợp:
 
 > [[Team Workflow]]
-```
