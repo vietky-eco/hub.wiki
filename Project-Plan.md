@@ -1,69 +1,106 @@
+```md
 # Project Plan
 
 | Mốc | Thông tin hiện có |
 | --- | --- |
 | Current Phase | **Product Definition** |
-| Seminar giới thiệu sản phẩm | **22/10/2026**; giờ, thời lượng và tiêu chí trình bày: chưa xác định |
 | Nhịp làm việc | Sprint một tuần; xem lại sau hai sprint |
 | Sprint 1 | 15–21/10 |
 | Sprint 2 | 22–28/10 |
 | Khung giờ họp nhóm | **22:00–22:30** |
-| Nộp và bảo vệ cuối kỳ | Chưa có ngày chính thức |
+| Báo cáo trên lớp | **18–19/11/2026**, khoảng **15 phút/nhóm** |
+| Deadline nộp Workshop | **22/11/2026** |
+| Workshop | **23–29/11/2026** |
+| Peer Review | Mỗi nhóm nhận **7 góp ý từ 7 sinh viên khác** |
+| Vấn đáp | Chốt lịch sau khi Workshop kết thúc |
 
 ---
 
-## Mục tiêu gần nhất
+## Mục tiêu hiện tại
 
-Trước seminar, nhóm cần hoàn thành:
+Nhóm cần hoàn thành:
 
-- Product Definition ở mức đủ để trình bày.
-- Figma prototype cho luồng Core.
-- Sample Dataset có nguồn.
-- Slide seminar.
-- Tiến độ thực tế từ Jira.
+- Chốt Product Definition và Core Scope.
+- Hoàn thiện Product Specification.
+- Xây dựng Sample Dataset có nguồn.
+- Hoàn thiện Figma prototype cho Core Flow.
+- Kiểm chứng Data Model bằng Vertical Slice.
+- Chuẩn bị chuyển sang Development.
 
-Luồng prototype chính:
+Core Flow:
 
 > **Timeline → Detail → Related Content**
 
-Trang Detail cần thể hiện được **Summary, Context và Source Transparency**.
+Trang Detail cần thể hiện:
 
-`Knowledge Graph` và `Interactive Map` chỉ là hướng mở rộng, không phải yêu cầu của prototype hiện tại.
+- **Summary**
+- **Context**
+- **Source Transparency**
+
+`Knowledge Graph` và `Interactive Map` hiện chỉ là hướng mở rộng, không thuộc Core Scope.
 
 ---
 
-## Đầu ra seminar
+## Các mốc chính
 
-| Đầu ra | Nội dung |
+| Thời gian | Mục tiêu |
 | --- | --- |
-| **Slide** | Problem, Primary User, hướng sản phẩm, Core Feature, prototype, dữ liệu/kỹ thuật, tiến độ và bước tiếp theo |
-| **Prototype** | Figma bấm được qua Timeline → Detail → Related Content bằng dữ liệu mẫu có nguồn |
-| **Sample Dataset** | Một tập dữ liệu nhỏ đủ chạy luồng prototype |
+| **15–21/10** | Chốt Product Definition, Sample Dataset và prototype Core Flow |
+| **21/10, 22:00–22:30** | Review Sprint 1 |
+| **22–28/10** | Hoàn thiện Product Specification, Technical Design và chuẩn bị Development |
+| **28/10, 22:00–22:30** | Review Sprint 2; chốt Development Goal |
+| **29/10–17/11** | Phát triển Core Feature, kiểm thử và hoàn thiện bản demo |
+| **18–19/11** | Báo cáo trên lớp, khoảng 15 phút/nhóm |
+| **20–21/11** | Sửa lỗi và hoàn thiện bản nộp sau feedback |
+| **22/11** | Deadline nộp bài lên Workshop |
+| **23–29/11** | Workshop và Peer Review |
+| **Sau 29/11** | Tổng hợp feedback, sửa bản cuối và chuẩn bị vấn đáp |
+
+---
+
+## Đầu ra trước báo cáo
+
+| Đầu ra | Yêu cầu |
+| --- | --- |
+| **Website Demo** | Core Flow hoạt động ổn định |
+| **Dataset** | Dữ liệu đủ cho phạm vi demo, có nguồn và traceability |
+| **Slide** | Problem → User → Solution → Core Feature → Demo → Technical → Results |
+| **Documentation** | Product Specification, Technical Design, Testing và các quyết định quan trọng được cập nhật |
 | **Tiến độ** | Done / In Progress / Next lấy trực tiếp từ Jira |
 
 Primary User hiện tại:
 
-> **Giới trẻ vãng lai có nhu cầu tìm hiểu lịch sử – văn hóa Việt Nam.**
+> **Giới trẻ có nhu cầu tìm hiểu lịch sử – văn hóa Việt Nam theo kiểu vãng lai.**
 
 ---
 
-## Lịch làm việc
+## Workshop và Peer Review
 
-| Khi nào | Mục tiêu |
-| --- | --- |
-| **15–19/10** | Chốt Product Definition; chuẩn bị Sample Dataset; thiết kế prototype và slide |
-| **20/10** | Gửi bản review nội bộ: slide + prototype + dữ liệu mẫu |
-| **21/10, 22:00–22:30** | Review Sprint 1; sửa và chốt bản seminar; tập trình bày |
-| **22/10** | Seminar; ghi nhận câu hỏi và feedback |
-| **23–27/10** | Đưa feedback vào Jira; điều chỉnh Product Specification / thiết kế nếu cần |
-| **28/10, 22:00–22:30** | Review Sprint 2 và chốt mục tiêu Development tiếp theo |
+- Nộp bài lên Workshop trước **22/11/2026**.
+- Workshop diễn ra từ **23–29/11/2026**.
+- Nhóm sẽ nhận **7 góp ý từ 7 sinh viên khác trong lớp**.
+- Feedback cần được phân loại thành:
+  - Bug
+  - Content/Data Issue
+  - UX Issue
+  - Improvement
+- Những thay đổi được chấp nhận sẽ được đưa vào Jira trước bản cuối.
 
 ---
 
 ## Theo dõi công việc
 
-Sprint Goal, assignee, task và tiến độ thực tế được quản lý trên **Jira**, không chép lại vào trang này.
+Sprint Goal, assignee, issue và tiến độ thực tế được quản lý trên **Jira**, không chép lại vào trang này.
 
-Các thay đổi về phạm vi hoặc hướng sản phẩm được ghi tại:
+Thay đổi về phạm vi hoặc hướng sản phẩm:
 
 > [[Decision Log]]
+
+Rủi ro ảnh hưởng kế hoạch:
+
+> [[Risk Register]]
+
+Quy trình phát triển và phối hợp:
+
+> [[Team Workflow]]
+```
