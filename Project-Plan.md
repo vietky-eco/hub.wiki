@@ -13,31 +13,6 @@
 
 ---
 
-## Mục tiêu hiện tại
-
-Nhóm cần hoàn thành:
-
-- Chốt Product Definition và Core Scope.
-- Hoàn thiện Product Specification.
-- Xây dựng Sample Dataset có nguồn.
-- Hoàn thiện Figma prototype cho Core Flow.
-- Kiểm chứng Data Model bằng Vertical Slice.
-- Chuẩn bị chuyển sang Development.
-
-Core Flow:
-
-> **Timeline → Detail → Related Content**
-
-Trang Detail cần thể hiện:
-
-- **Summary**
-- **Context**
-- **Source Transparency**
-
-`Knowledge Graph` và `Interactive Map` hiện chỉ là hướng mở rộng, không thuộc Core Scope.
-
----
-
 ## Các mốc chính
 
 | Thời gian | Mục tiêu |
