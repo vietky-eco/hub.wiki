@@ -1,6 +1,6 @@
 ### 00. Home
 
-- [[Home|Project Overview]]
+- [[Home|Home]]
 
 ### 01. Project Management
 
