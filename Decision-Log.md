@@ -1,4 +1,3 @@
-```md
 ## D-01–D-08 · Hướng sản phẩm ban đầu — 23/09/2026 ([Biên bản](https://docs.google.com/document/d/1Kzc3VTYBIP5q8s7pXQY-kbOb04r7b9ZaVd1Nt9e6Ilc/edit?usp=sharing))
 
 | ID | Quyết định | Trạng thái |
@@ -43,4 +42,3 @@
 Chi tiết Evidence:
 
 > [[Discovery Report]]
-```
